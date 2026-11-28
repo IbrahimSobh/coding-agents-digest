@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-28T08:41+02:00",
- "updated_label": "Nov 28, 08:41",
+ "updated": "2026-11-28T23:41+02:00",
+ "updated_label": "Nov 28, 23:41",
  "window": "Nov 21 to Nov 28, 2026",
- "headline": "Security fixes and new defaults led the week, and auto mode now asks less in Antigravity CLI and Claude Code.",
+ "headline": "Security fixes and new defaults led the week, and Antigravity CLI 1.5.19 added conversation cleanup and a transcript mode.",
  "themes": [
   {
    "tag": "Security",
@@ -23,5 +23,5 @@
    "so_what": "fewer prompts also means fewer checkpoints, so keep your ask and deny rules current."
   }
  ],
- "watch_next": "Claude Code's managed marketplace auto-update starts on November 30, so review those settings before then. Kilo Code v7.8.40 moved auto-approve to a user-level setting, so check your rules after updating."
+ "watch_next": "Claude Code's managed marketplace auto-update starts on November 30, so review those settings before then. Antigravity CLI keeps saved conversations by default, and 1.5.19 added commands to see their disk use. Kilo Code v7.8.40 moved auto-approve to a user-level setting, so check your rules after updating."
 }

@@ -555,5 +555,6 @@
  {"tool": "antigravity-cli", "tag": "1.5.17", "date": "2026-11-25"},
  {"tool": "antigravity-cli", "tag": "1.5.18", "date": "2026-11-26"},
  {"tool": "kilo-code", "tag": "v7.8.40", "date": "2026-11-27"},
- {"tool": "antigravity-cli", "tag": "1.5.19", "date": "2026-11-28"}
+ {"tool": "antigravity-cli", "tag": "1.5.19", "date": "2026-11-28"},
+ {"tool": "antigravity-cli", "tag": "1.5.20", "date": "2026-11-29"}
 ]

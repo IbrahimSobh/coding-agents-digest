@@ -1,27 +1,27 @@
 {
- "updated": "2026-11-28T23:41+02:00",
- "updated_label": "Nov 28, 23:41",
- "window": "Nov 21 to Nov 28, 2026",
- "headline": "Security fixes and new defaults led the week, and Antigravity CLI 1.5.19 added conversation cleanup and a transcript mode.",
+ "updated": "2026-11-29T08:41+02:00",
+ "updated_label": "Nov 29, 08:41",
+ "window": "Nov 22 to Nov 29, 2026",
+ "headline": "Antigravity CLI 1.5.20 adds conversation compaction, and Claude Code's marketplace auto-update starts tomorrow, November 30.",
  "themes": [
   {
    "tag": "Security",
-   "title": "Security fixes in Antigravity CLI",
-   "facts": "Antigravity CLI [1.5.14](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.14) fixed a Windows credential leak through UNC paths, and [1.5.17](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.17) closes a bypass of approval and deny rules on sensitive files in enterprise sessions.",
+   "title": "Sensitive-file approvals fixed in Antigravity CLI",
+   "facts": "Antigravity CLI [1.5.17](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.17) closes a bypass of approval and deny rules on sensitive files in enterprise sessions.",
    "so_what": "update Antigravity CLI to 1.5.17 or later."
   },
   {
-   "tag": "Defaults",
-   "title": "New defaults change effort and marketplace updates",
-   "facts": "Antigravity CLI [1.5.15](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.15) defaults Orchestrator effort to high when unset. Claude Code [2.1.331](https://github.com/anthropics/claude-code/releases/tag/v2.1.331) auto-updates managed plugin marketplaces from November 30 unless you set `autoUpdate` to false.",
-   "so_what": "pin the effort and marketplace settings you rely on before the defaults apply to your jobs."
+   "tag": "Deadline",
+   "title": "Marketplace auto-update starts November 30",
+   "facts": "Claude Code [2.1.331](https://github.com/anthropics/claude-code/releases/tag/v2.1.331) auto-updates managed plugin marketplaces from November 30 unless you set `autoUpdate` to false. Antigravity CLI [1.5.15](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.15) also defaults Orchestrator effort to high when unset.",
+   "so_what": "set `autoUpdate` to false on each managed marketplace today if you want it fixed."
   },
   {
-   "tag": "Auto mode",
-   "title": "Auto mode asks less in more places",
-   "facts": "Antigravity CLI [1.5.14](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.14) stopped asking before reads outside the workspace, and [1.5.16](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.16) asks less often before creating or editing files inside Git, Jujutsu or Mercurial repositories. Claude Code [2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332) starts terminal and VS Code sessions in auto mode on some clouds.",
-   "so_what": "fewer prompts also means fewer checkpoints, so keep your ask and deny rules current."
+   "tag": "Storage",
+   "title": "Saved conversations get cleanup commands",
+   "facts": "Antigravity CLI [1.5.19](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.19) added commands to see saved-conversation disk use, and [1.5.20](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.20) added `agy conversations compact` to shrink idle ones while keeping backups.",
+   "so_what": "check `agy conversations list` for backup disk use before you remove anything."
   }
  ],
- "watch_next": "Claude Code's managed marketplace auto-update starts on November 30, so review those settings before then. Antigravity CLI keeps saved conversations by default, and 1.5.19 added commands to see their disk use. Kilo Code v7.8.40 moved auto-approve to a user-level setting, so check your rules after updating."
+ "watch_next": "Claude Code's managed marketplace auto-update starts on November 30, so pin `autoUpdate` before then if you want it fixed. Antigravity CLI 1.5.20 is the newest release, so watch its next stable tag for more conversation-storage changes."
 }

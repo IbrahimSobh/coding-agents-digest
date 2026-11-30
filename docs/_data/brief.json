@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T23:41+02:00",
- "updated_label": "Nov 29, 23:41",
- "window": "Nov 22 to Nov 29, 2026",
- "headline": "Antigravity CLI 1.5.20 adds conversation compaction, and Claude Code's marketplace auto-update starts tomorrow, November 30.",
+ "updated": "2026-11-30T08:41+02:00",
+ "updated_label": "Nov 30, 08:41",
+ "window": "Nov 23 to Nov 30, 2026",
+ "headline": "Claude Code's managed marketplace auto-update starts today, November 30, and Antigravity CLI 1.5.20 added conversation compaction.",
  "themes": [
   {
    "tag": "Security",
@@ -12,7 +12,7 @@
   },
   {
    "tag": "Deadline",
-   "title": "Marketplace auto-update starts November 30",
+   "title": "Marketplace auto-update starts today",
    "facts": "Claude Code [2.1.331](https://github.com/anthropics/claude-code/releases/tag/v2.1.331) auto-updates managed plugin marketplaces from November 30 unless you set `autoUpdate` to false. Antigravity CLI [1.5.15](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.15) also defaults Orchestrator effort to high when unset.",
    "so_what": "set `autoUpdate` to false on each managed marketplace today if you want it fixed."
   },
@@ -23,5 +23,5 @@
    "so_what": "check `agy conversations list` for backup disk use before you remove anything."
   }
  ],
- "watch_next": "Claude Code's managed marketplace auto-update starts on November 30, so pin `autoUpdate` before then if you want it fixed. Antigravity CLI 1.5.20 is the newest release, so watch its next stable tag for more conversation-storage changes."
+ "watch_next": "Claude Code's managed marketplace auto-update starts today, so set `autoUpdate` to false now if you want those marketplaces fixed. No tool has a new stable release since Antigravity CLI 1.5.20, Codex rust-v0.172.0 and Kilo Code v7.8.40, so watch their next stable tags."
 }

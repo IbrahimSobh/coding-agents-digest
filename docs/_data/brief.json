@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T08:41+02:00",
- "updated_label": "Dec 1, 08:41",
+ "updated": "2026-12-01T23:41+02:00",
+ "updated_label": "Dec 1, 23:41",
  "window": "Nov 24 to Dec 1, 2026",
  "headline": "Claude Code 2.1.333 can break scripts with two changes; Antigravity CLI 1.5.17 closed a sensitive-file approval bypass.",
  "themes": [
@@ -23,5 +23,5 @@
    "so_what": "set `autoUpdate` to false on each managed marketplace if you want it fixed at its current version."
   }
  ],
- "watch_next": "Read the ⚠️ items for Claude Code 2.1.333 on the action board before your next run. Antigravity CLI, Codex CLI, Kilo Code and OpenCode had no new stable release since their last tags."
+ "watch_next": "Antigravity CLI 1.5.21 came out today, and the 2.1.333 ⚠️ items for Claude Code are still on the action board. Codex CLI, Kilo Code and OpenCode had no new stable release."
 }

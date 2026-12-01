@@ -713,5 +713,31 @@
    "flagged": "2026-11-25",
    "category": "security",
    "dismissed": false
+ },
+ {
+  "id": "claude-code-2.1.333-allowed-tools-one-value",
+  "tool": "claude-code",
+  "version": "2.1.333",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+  "title": "--allowedTools and --tools need one value",
+  "affects": "your launch scripts pass the --allowedTools or --tools list as several values.",
+  "do": "pass the list in one value, such as `--allowedTools \"Read,Edit,Write\"`.",
+  "deadline": null,
+  "flagged": "2026-12-01",
+  "category": "breaks-automation",
+  "dismissed": false
+ },
+ {
+  "id": "claude-code-2.1.333-sdk-background-stops",
+  "tool": "claude-code",
+  "version": "2.1.333",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+  "title": "SDK background work stops with its host",
+  "affects": "your SDK or scripted sessions start background commands, monitors or wakeups and expect them to keep running after the host exits.",
+  "do": "set `CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0` to opt out of the new behavior.",
+  "deadline": null,
+  "flagged": "2026-12-01",
+  "category": "breaks-automation",
+  "dismissed": false
  }
 ]

@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-03T08:41+02:00",
- "updated_label": "Dec 3, 08:41",
+ "updated": "2026-12-03T23:41+02:00",
+ "updated_label": "Dec 3, 23:41",
  "window": "Nov 26 to Dec 3, 2026",
- "headline": "Hooks gained power in three tools this week, and Claude Code 2.1.333 can still break launch scripts.",
+ "headline": "Claude Code 2.1.336 lets organizations apply hooks, and plugin validators now check more in two tools.",
  "themes": [
   {
    "tag": "Hooks",
    "title": "Hooks can gate or rewrite tool calls",
-   "facts": "Claude Code [2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) added an `Interrupt` hook event for stopped turns, Antigravity CLI [1.5.21](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.21) lets a `PostToolUse` hook replace a tool's output, and Codex CLI [0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0) lets a failing hook block the tool it guards.",
+   "facts": "Claude Code [2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) lets enterprise organizations apply hooks, and Claude Code [2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) added an `Interrupt` hook event. Antigravity CLI [1.5.21](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.21) lets a `PostToolUse` hook replace a tool's output, and Codex CLI [0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0) lets a failing hook block the tool it guards.",
    "so_what": "review your hook scripts after each update, since they now decide what a tool may do."
+  },
+  {
+   "tag": "Plugins",
+   "title": "Plugin validators check more",
+   "facts": "Claude Code [2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) warns about files in a plugin's `bin/` folder, which claude.ai refuses. Antigravity CLI [1.5.23](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.23) makes `agy plugin validate` check 1.1.0 manifests and `hooks.json` files.",
+   "so_what": "run the validator on your plugin before you publish it."
   },
   {
    "tag": "Breaks",
    "title": "Two Claude Code changes can break scripts",
    "facts": "Claude Code [2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) makes `--allowedTools` and `--tools` take each list as one value, and stops SDK background commands and monitors once the host is gone.",
    "so_what": "check launch scripts and SDK runs that start background work before they run again."
-  },
-  {
-   "tag": "Security",
-   "title": "Provider keys go only to their own hosts",
-   "facts": "Kilo Code [v7.8.40](https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.40) sends provider keys and bearer tokens only to their matching hosts.",
-   "so_what": "update Kilo Code to v7.8.40 or later."
   }
  ],
- "watch_next": "Claude Code 2.1.335 is the newest stable release, so check any hook script that should react to stopped turns. The two ⚠️ items from Claude Code 2.1.333 are still on the action board."
+ "watch_next": "Claude Code 2.1.336 is the newest stable release. Kilo Code v7.8.43 is a pre-release whose notes remove autocomplete, and its stable release will repeat them."
 }

@@ -1,28 +1,28 @@
 {
-  "last_run": "2026-12-03T08:41+02:00",
-  "last_entry_file": "docs/digests/2026-12-03-0841.md",
-  "last_snapshot": "2026-12-03",
-  "timezone": "Africa/Cairo",
-  "tools": {
-    "claude-code": {
-      "last_tag": "v2.1.335",
-      "last_release_date": "2026-12-03"
-    },
-    "antigravity-cli": {
-      "last_tag": "1.5.22",
-      "last_release_date": "2026-12-02"
-    },
-    "codex": {
-      "last_tag": "rust-v0.173.0",
-      "last_release_date": "2026-12-02"
-    },
-    "kilo-code": {
-      "last_tag": "v7.8.40",
-      "last_release_date": "2026-11-27"
-    },
-    "opencode": {
-      "last_tag": "v1.19.6",
-      "last_release_date": "2026-11-17"
-    }
+ "last_run": "2026-12-03T23:41+02:00",
+ "last_entry_file": "docs/digests/2026-12-03-2341.md",
+ "last_snapshot": "2026-12-03",
+ "timezone": "Africa/Cairo",
+ "tools": {
+  "claude-code": {
+   "last_tag": "v2.1.336",
+   "last_release_date": "2026-12-03"
+  },
+  "antigravity-cli": {
+   "last_tag": "1.5.23",
+   "last_release_date": "2026-12-03"
+  },
+  "codex": {
+   "last_tag": "rust-v0.173.0",
+   "last_release_date": "2026-12-02"
+  },
+  "kilo-code": {
+   "last_tag": "v7.8.40",
+   "last_release_date": "2026-11-27"
+  },
+  "opencode": {
+   "last_tag": "v1.19.6",
+   "last_release_date": "2026-11-17"
   }
+ }
 }

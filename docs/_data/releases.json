@@ -561,5 +561,6 @@
  {"tool": "antigravity-cli", "tag": "1.5.21", "date": "2026-12-01"},
  {"tool": "claude-code", "tag": "v2.1.334", "date": "2026-12-02"},
  {"tool": "codex", "tag": "rust-v0.173.0", "date": "2026-12-02"},
- {"tool": "antigravity-cli", "tag": "1.5.22", "date": "2026-12-02"}
+ {"tool": "antigravity-cli", "tag": "1.5.22", "date": "2026-12-02"},
+ {"tool": "claude-code", "tag": "v2.1.335", "date": "2026-12-03"}
 ]

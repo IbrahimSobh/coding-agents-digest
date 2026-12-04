@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T23:41+02:00",
- "updated_label": "Dec 3, 23:41",
- "window": "Nov 26 to Dec 3, 2026",
- "headline": "Claude Code 2.1.336 lets organizations apply hooks, and plugin validators now check more in two tools.",
+ "updated": "2026-12-04T08:40+02:00",
+ "updated_label": "Dec 4, 08:40",
+ "window": "Nov 27 to Dec 4, 2026",
+ "headline": "Hooks now gate or rewrite tool calls in three tools, and Claude Code 2.1.336 lets organizations apply them.",
  "themes": [
   {
    "tag": "Hooks",
@@ -23,5 +23,5 @@
    "so_what": "check launch scripts and SDK runs that start background work before they run again."
   }
  ],
- "watch_next": "Claude Code 2.1.336 is the newest stable release. Kilo Code v7.8.43 is a pre-release whose notes remove autocomplete, and its stable release will repeat them."
+ "watch_next": "Codex CLI, Antigravity CLI and Kilo Code could not be read this run, so their newest tags (Codex rust-v0.174.0, Antigravity CLI 1.5.24, Kilo Code v7.8.43) are not yet covered. The next run will check them."
 }

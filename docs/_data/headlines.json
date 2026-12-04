@@ -439,5 +439,14 @@
   "window": "Nov 26 to Dec 3, 2026",
   "headline": "Claude Code 2.1.336 lets organizations apply hooks, and plugin validators now check more in two tools."
  },
- {"updated": "2026-12-04T08:40+02:00", "window": "Nov 27 to Dec 4, 2026", "headline": "Hooks now gate or rewrite tool calls in three tools, and Claude Code 2.1.336 lets organizations apply them."}
+ {
+  "updated": "2026-12-04T08:40+02:00",
+  "window": "Nov 27 to Dec 4, 2026",
+  "headline": "Hooks now gate or rewrite tool calls in three tools, and Claude Code 2.1.336 lets organizations apply them."
+ },
+ {
+  "updated": "2026-12-04T23:40+02:00",
+  "window": "Nov 27 to Dec 4, 2026",
+  "headline": "Claude Code 2.1.337 makes failed auto-mode checks exit 1 in scripts, and Antigravity CLI 1.5.24 fixes permission bypasses."
+ }
 ]

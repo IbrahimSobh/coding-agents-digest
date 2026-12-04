@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T08:40+02:00",
- "updated_label": "Dec 4, 08:40",
+ "updated": "2026-12-04T23:40+02:00",
+ "updated_label": "Dec 4, 23:40",
  "window": "Nov 27 to Dec 4, 2026",
- "headline": "Hooks now gate or rewrite tool calls in three tools, and Claude Code 2.1.336 lets organizations apply them.",
+ "headline": "Claude Code 2.1.337 makes failed auto-mode checks exit 1 in scripts, and Antigravity CLI 1.5.24 fixes permission bypasses.",
  "themes": [
   {
    "tag": "Hooks",
@@ -11,17 +11,17 @@
    "so_what": "review your hook scripts after each update, since they now decide what a tool may do."
   },
   {
-   "tag": "Plugins",
-   "title": "Plugin validators check more",
-   "facts": "Claude Code [2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) warns about files in a plugin's `bin/` folder, which claude.ai refuses. Antigravity CLI [1.5.23](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.23) makes `agy plugin validate` check 1.1.0 manifests and `hooks.json` files.",
-   "so_what": "run the validator on your plugin before you publish it."
+   "tag": "Breaks",
+   "title": "Claude Code changes can break scripts",
+   "facts": "Claude Code [2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) makes `--allowedTools` and `--tools` take each list as one value, and stops SDK background commands and monitors once the host is gone. Claude Code [2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) makes `claude -p` and SDK runs exit 1 when auto mode cannot check an action.",
+   "so_what": "check launch scripts, SDK runs and exit-code handling before they run again."
   },
   {
-   "tag": "Breaks",
-   "title": "Two Claude Code changes can break scripts",
-   "facts": "Claude Code [2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) makes `--allowedTools` and `--tools` take each list as one value, and stops SDK background commands and monitors once the host is gone.",
-   "so_what": "check launch scripts and SDK runs that start background work before they run again."
+   "tag": "Safety",
+   "title": "Safety checks fail closed",
+   "facts": "Claude Code [2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) exits 1 when auto mode cannot check an action, and Antigravity CLI [1.5.24](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.24) fixes non-strict modes that skipped protections on sensitive paths and `Ask` rules.",
+   "so_what": "treat a failed safety check as a stop, not a pass, in your own scripts."
   }
  ],
- "watch_next": "Codex CLI, Antigravity CLI and Kilo Code could not be read this run, so their newest tags (Codex rust-v0.174.0, Antigravity CLI 1.5.24, Kilo Code v7.8.43) are not yet covered. The next run will check them."
+ "watch_next": "Kilo Code's newest pre-release, v7.8.43, removes autocomplete because Mistral retires Codestral on December 31, so watch for that in the next stable Kilo Code release."
 }

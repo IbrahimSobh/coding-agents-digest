@@ -453,5 +453,10 @@
   "updated": "2026-12-05T08:40+02:00",
   "window": "Nov 28 to Dec 5, 2026",
   "headline": "Hooks now decide what tools may do in three tools, and Antigravity CLI 1.5.25 makes broken hooks fail open."
+ },
+ {
+  "updated": "2026-12-05T23:40+02:00",
+  "window": "Nov 28 to Dec 5, 2026",
+  "headline": "Hooks now decide what tools may do in three tools, and Antigravity CLI 1.5.25 makes broken hooks fail open."
  }
 ]

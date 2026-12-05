@@ -765,5 +765,31 @@
   "flagged": "2026-12-04",
   "category": "security",
   "dismissed": false
+ },
+ {
+  "id": "antigravity-cli-1.5.25-hooks-fail-open",
+  "tool": "antigravity-cli",
+  "version": "1.5.25",
+  "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25",
+  "title": "Hooks now fail open on errors",
+  "affects": "Your `hooks.json` has user or workspace `PreToolUse` hooks that act as safety gates.",
+  "do": "Make each safety gate exit `0` and print `{\"decision\": \"deny\"}` to block a call, or a broken hook will let it through.",
+  "deadline": null,
+  "flagged": "2026-12-05",
+  "category": "breaks-automation",
+  "dismissed": false
+ },
+ {
+  "id": "antigravity-cli-1.5.25-cli-graphics-renamed",
+  "tool": "antigravity-cli",
+  "version": "1.5.25",
+  "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25",
+  "title": "Terminal graphics variable renamed",
+  "affects": "You set `CLI_GRAPHICS` to choose terminal graphics.",
+  "do": "Rename it to `AGY_CLI_GRAPHICS`, because `CLI_GRAPHICS` is no longer read.",
+  "deadline": null,
+  "flagged": "2026-12-05",
+  "category": "removed",
+  "dismissed": false
  }
 ]

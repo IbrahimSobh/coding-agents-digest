@@ -448,5 +448,10 @@
   "updated": "2026-12-04T23:40+02:00",
   "window": "Nov 27 to Dec 4, 2026",
   "headline": "Claude Code 2.1.337 makes failed auto-mode checks exit 1 in scripts, and Antigravity CLI 1.5.24 fixes permission bypasses."
+ },
+ {
+  "updated": "2026-12-05T08:40+02:00",
+  "window": "Nov 28 to Dec 5, 2026",
+  "headline": "Hooks now decide what tools may do in three tools, and Antigravity CLI 1.5.25 makes broken hooks fail open."
  }
 ]

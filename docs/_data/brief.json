@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-04T23:40+02:00",
- "updated_label": "Dec 4, 23:40",
- "window": "Nov 27 to Dec 4, 2026",
- "headline": "Claude Code 2.1.337 makes failed auto-mode checks exit 1 in scripts, and Antigravity CLI 1.5.24 fixes permission bypasses.",
+ "updated": "2026-12-05T08:40+02:00",
+ "updated_label": "Dec 5, 08:40",
+ "window": "Nov 28 to Dec 5, 2026",
+ "headline": "Hooks now decide what tools may do in three tools, and Antigravity CLI 1.5.25 makes broken hooks fail open.",
  "themes": [
   {
    "tag": "Hooks",
    "title": "Hooks can gate or rewrite tool calls",
-   "facts": "Claude Code [2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) lets enterprise organizations apply hooks, and Claude Code [2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) added an `Interrupt` hook event. Antigravity CLI [1.5.21](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.21) lets a `PostToolUse` hook replace a tool's output, and Codex CLI [0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0) lets a failing hook block the tool it guards.",
+   "facts": "Claude Code [2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) lets enterprise organizations apply hooks, and Claude Code [2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) added an `Interrupt` hook event. Antigravity CLI [1.5.21](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.21) lets a `PostToolUse` hook replace a tool's output, and Codex CLI [0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0) lets a failing hook block the tool it guards. Antigravity CLI [1.5.25](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25) makes a broken `PreToolUse` hook let the call through, so a safety gate must exit `0` with a deny decision.",
    "so_what": "review your hook scripts after each update, since they now decide what a tool may do."
   },
   {

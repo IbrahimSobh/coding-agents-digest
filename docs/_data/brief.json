@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-05T23:40+02:00",
- "updated_label": "Dec 5, 23:40",
- "window": "Nov 28 to Dec 5, 2026",
- "headline": "Hooks now decide what tools may do in three tools, and Antigravity CLI 1.5.25 makes broken hooks fail open.",
+ "updated": "2026-12-06T08:40+02:00",
+ "updated_label": "Dec 6, 08:40",
+ "window": "Nov 29 to Dec 6, 2026",
+ "headline": "Hooks gained more control in three tools, and each tool handles a failed check differently.",
  "themes": [
   {
    "tag": "Hooks",
    "title": "Hooks can gate or rewrite tool calls",
-   "facts": "Claude Code [2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) lets enterprise organizations apply hooks, and Claude Code [2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) added an `Interrupt` hook event. Antigravity CLI [1.5.21](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.21) lets a `PostToolUse` hook replace a tool's output, and Codex CLI [0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0) lets a failing hook block the tool it guards. Antigravity CLI [1.5.25](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25) makes a broken `PreToolUse` hook let the call through, so a safety gate must exit `0` with a deny decision.",
+   "facts": "Claude Code [2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) lets Enterprise Admin Console organizations apply hooks, and Claude Code [2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) added an `Interrupt` hook event. Antigravity CLI [1.5.21](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.21) lets a `PostToolUse` hook replace a tool's output, and Codex CLI [0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0) lets a failing hook block the tool it guards.",
    "so_what": "review your hook scripts after each update, since they now decide what a tool may do."
   },
   {
    "tag": "Breaks",
-   "title": "Claude Code changes can break scripts",
-   "facts": "Claude Code [2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) makes `--allowedTools` and `--tools` take each list as one value, and stops SDK background commands and monitors once the host is gone. Claude Code [2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) makes `claude -p` and SDK runs exit 1 when auto mode cannot check an action.",
-   "so_what": "check launch scripts, SDK runs and exit-code handling before they run again."
+   "title": "Some tool changes break scripts",
+   "facts": "Claude Code [2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) makes `--allowedTools` and `--tools` take each list as one value. Antigravity CLI [1.5.20](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.20) makes a headless `-p` run with an unknown `--conversation` ID exit with a non-zero error.",
+   "so_what": "check launch scripts and exit-code handling before they run again."
   },
   {
-   "tag": "Safety",
-   "title": "Safety checks fail closed",
-   "facts": "Claude Code [2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) exits 1 when auto mode cannot check an action, and Antigravity CLI [1.5.24](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.24) fixes non-strict modes that skipped protections on sensitive paths and `Ask` rules.",
-   "so_what": "treat a failed safety check as a stop, not a pass, in your own scripts."
+   "tag": "Failures",
+   "title": "Failure handling differs by tool",
+   "facts": "Claude Code [2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) exits 1 when auto mode cannot check an action, and Antigravity CLI [1.5.25](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25) lets a tool call through when its `PreToolUse` hook is broken. Antigravity CLI [1.5.24](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.24) fixed non-strict modes that skipped checks on sensitive paths.",
+   "so_what": "test what each tool does when a check fails, and make your own safety gates explicitly deny."
   }
  ],
- "watch_next": "Kilo Code's newest pre-release, v7.8.43, removes autocomplete because Mistral retires Codestral on December 31, so watch for that in the next stable Kilo Code release."
+ "watch_next": "Kilo Code's tags v7.8.41 to v7.8.43 could not be checked this run, so their stability and notes are still pending; look for them in the next run."
 }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T08:40+02:00",
- "updated_label": "Dec 6, 08:40",
+ "updated": "2026-12-06T23:40+02:00",
+ "updated_label": "Dec 6, 23:40",
  "window": "Nov 29 to Dec 6, 2026",
  "headline": "Hooks gained more control in three tools, and each tool handles a failed check differently.",
  "themes": [
@@ -23,5 +23,5 @@
    "so_what": "test what each tool does when a check fails, and make your own safety gates explicitly deny."
   }
  ],
- "watch_next": "Kilo Code's tags v7.8.41 to v7.8.43 could not be checked this run, so their stability and notes are still pending; look for them in the next run."
+ "watch_next": "Kilo Code's tags v7.8.41 to v7.8.44 could not be checked this run, so their stability and notes are still pending; look for them in the next run."
 }

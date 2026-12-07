@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T08:40+02:00",
- "updated_label": "Dec 7, 08:40",
+ "updated": "2026-12-07T23:40+02:00",
+ "updated_label": "Dec 7, 23:40",
  "window": "Nov 30 to Dec 7, 2026",
  "headline": "Hooks gained more control in three tools, and each tool handles a failed check differently.",
  "themes": [
@@ -23,5 +23,5 @@
    "so_what": "test what each tool does when a check fails, and make your own safety gates explicitly deny."
   }
  ],
- "watch_next": "Kilo Code's v7.8.43 and v7.8.44 are marked Pre-release, so no Kilo Code stable release is pending. Look for the next stable release from Claude Code (after v2.1.337), Antigravity CLI (after 1.5.25) and Codex CLI (after rust-v0.174.0)."
+ "watch_next": "Claude Code v2.1.339 and Kilo Code v7.8.43 and v7.8.44 are newer tags whose stable status and dates could not be read this run, so check them first. Antigravity CLI (1.5.25), Codex CLI (rust-v0.174.0) and OpenCode (v1.19.6) have no newer stable tag."
 }

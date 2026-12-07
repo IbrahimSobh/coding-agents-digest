@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T23:40+02:00",
- "updated_label": "Dec 6, 23:40",
- "window": "Nov 29 to Dec 6, 2026",
+ "updated": "2026-12-07T08:40+02:00",
+ "updated_label": "Dec 7, 08:40",
+ "window": "Nov 30 to Dec 7, 2026",
  "headline": "Hooks gained more control in three tools, and each tool handles a failed check differently.",
  "themes": [
   {
@@ -13,7 +13,7 @@
   {
    "tag": "Breaks",
    "title": "Some tool changes break scripts",
-   "facts": "Claude Code [2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) makes `--allowedTools` and `--tools` take each list as one value. Antigravity CLI [1.5.20](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.20) makes a headless `-p` run with an unknown `--conversation` ID exit with a non-zero error.",
+   "facts": "Claude Code [2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) makes `--allowedTools` and `--tools` take each list as one value.",
    "so_what": "check launch scripts and exit-code handling before they run again."
   },
   {
@@ -23,5 +23,5 @@
    "so_what": "test what each tool does when a check fails, and make your own safety gates explicitly deny."
   }
  ],
- "watch_next": "Kilo Code's tags v7.8.41 to v7.8.44 could not be checked this run, so their stability and notes are still pending; look for them in the next run."
+ "watch_next": "Kilo Code's v7.8.43 and v7.8.44 are marked Pre-release, so no Kilo Code stable release is pending. Look for the next stable release from Claude Code (after v2.1.337), Antigravity CLI (after 1.5.25) and Codex CLI (after rust-v0.174.0)."
 }

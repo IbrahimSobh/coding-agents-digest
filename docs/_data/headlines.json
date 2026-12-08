@@ -478,5 +478,10 @@
   "updated": "2026-12-07T23:40+02:00",
   "window": "Nov 30 to Dec 7, 2026",
   "headline": "Hooks gained more control in three tools, and each tool handles a failed check differently."
+ },
+ {
+  "updated": "2026-12-08T08:40+02:00",
+  "window": "Dec 1 to Dec 8, 2026",
+  "headline": "Defaults and failure handling changed across tools, and Claude Code 2.1.339 and Antigravity 1.5.26 add more of both."
  }
 ]

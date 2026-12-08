@@ -791,5 +791,44 @@
   "flagged": "2026-12-05",
   "category": "removed",
   "dismissed": false
+ },
+ {
+  "id": "claude-code-2.1.339-trust-workspace-breaking",
+  "tool": "claude-code",
+  "version": "2.1.339",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+  "title": "Self-hosted runner: `--trust-workspace false` is breaking",
+  "affects": "self-hosted runner hosts that run with `--trust-workspace false`.",
+  "do": "before you update, put the allow rules, folders, sandbox hosts and model that sessions need in the host's `settings.json`.",
+  "deadline": null,
+  "flagged": "2026-12-08",
+  "category": "breaks-automation",
+  "dismissed": false
+ },
+ {
+  "id": "antigravity-cli-1.5.26-mcp-lazy-loading",
+  "tool": "antigravity-cli",
+  "version": "1.5.26",
+  "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.26",
+  "title": "MCP tools in `agy acp` now load lazily",
+  "affects": "clients that run `agy acp` with MCP servers.",
+  "do": "if your client needs every MCP tool schema in the prompt, opt in with `_meta.antigravity.eagerMcpServers`.",
+  "deadline": null,
+  "flagged": "2026-12-08",
+  "category": "default-change",
+  "dismissed": false
+ },
+ {
+  "id": "antigravity-cli-1.5.26-request-review-removed",
+  "tool": "antigravity-cli",
+  "version": "1.5.26",
+  "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.26",
+  "title": "Permission preset `request review` is removed",
+  "affects": "users of remote-agent sessions who chose `request review` in `/config`.",
+  "do": "switch to `proceed-in-sandbox` or `always-proceed (turbo)` in the Remote Agent tab of `/config`.",
+  "deadline": null,
+  "flagged": "2026-12-08",
+  "category": "removed",
+  "dismissed": false
  }
 ]

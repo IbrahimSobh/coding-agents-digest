@@ -830,5 +830,83 @@
   "flagged": "2026-12-08",
   "category": "removed",
   "dismissed": false
+ },
+ {
+  "id": "claude-code-2.1.340-desktop-settings-deadline",
+  "tool": "claude-code",
+  "version": "2.1.340",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+  "title": "Four Claude Desktop settings stop working on Dec 17",
+  "affects": "Claude Desktop users on a gateway who still use the four settings it stops accepting, such as `chatTabEnabled`.",
+  "do": "Remove the settings that the startup warning names before December 17, 2026.",
+  "deadline": "2026-12-17",
+  "flagged": "2026-12-09",
+  "category": "deadline",
+  "dismissed": false
+ },
+ {
+  "id": "claude-code-2.1.340-mv-accept-edits-allow",
+  "tool": "claude-code",
+  "version": "2.1.340",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+  "title": "Accept edits mode asks before every `mv`",
+  "affects": "headless, background and scheduled runs in accept edits mode that call `mv`.",
+  "do": "Add an allow rule such as `Bash(mv *)` for those runs.",
+  "deadline": null,
+  "flagged": "2026-12-09",
+  "category": "breaks-automation",
+  "dismissed": false
+ },
+ {
+  "id": "claude-code-2.1.340-self-hosted-cloud-settings",
+  "tool": "claude-code",
+  "version": "2.1.340",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+  "title": "Self-hosted runners use the cloud settings in `managed-settings.json`",
+  "affects": "self-hosted runner operators with cloud provider settings in `managed-settings.json`.",
+  "do": "Before you update, delete any cloud provider or sign-in command there that you don't want.",
+  "deadline": null,
+  "flagged": "2026-12-09",
+  "category": "default-change",
+  "dismissed": false
+ },
+ {
+  "id": "claude-code-2.1.340-windows-backslash-commands",
+  "tool": "claude-code",
+  "version": "2.1.340",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+  "title": "Windows Bash now treats backslashes like Git Bash",
+  "affects": "Windows users with skills or instructions that contain commands with two backslashes in a row.",
+  "do": "Check those skills and instructions for such commands and update them.",
+  "deadline": null,
+  "flagged": "2026-12-09",
+  "category": "breaks-automation",
+  "dismissed": false
+ },
+ {
+  "id": "antigravity-cli-1.5.27-hook-ask-deny-enforced",
+  "tool": "antigravity-cli",
+  "version": "1.5.27",
+  "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.27",
+  "title": "Hook `ask` and `deny` results are now enforced",
+  "affects": "anyone who runs Antigravity CLI headless (`-p`) or autonomously with `PreToolUse` hooks that return `ask` or `deny`.",
+  "do": "Check `hooks.json` for those results on tools without a permission entry, since those calls are now denied in headless runs.",
+  "deadline": null,
+  "flagged": "2026-12-09",
+  "category": "breaks-automation",
+  "dismissed": false
+ },
+ {
+  "id": "codex-0.175.0-cloud-commands-removed",
+  "tool": "codex",
+  "version": "0.175.0",
+  "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+  "title": "`codex cloud` and `codex apply` are removed",
+  "affects": "scripts or workflows that call `codex cloud` or `codex apply`.",
+  "do": "Switch them to `codex exec --cloud`.",
+  "deadline": null,
+  "flagged": "2026-12-09",
+  "category": "removed",
+  "dismissed": false
  }
 ]

@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-08T23:40+02:00",
- "updated_label": "Dec 8, 23:40",
- "window": "Dec 1 to Dec 8, 2026",
- "headline": "Defaults and failure handling changed across tools, and Claude Code 2.1.339 and Antigravity 1.5.26 add more of both.",
+ "updated": "2026-12-09T08:40+02:00",
+ "updated_label": "Dec 9, 08:40",
+ "window": "Dec 2 to Dec 9, 2026",
+ "headline": "Claude Code 2.1.340 sets a Dec 17 settings deadline, and Codex CLI 0.175.0 removes its cloud commands.",
  "themes": [
   {
    "tag": "Hooks",
-   "title": "Hooks can gate or rewrite tool calls",
-   "facts": "Claude Code [2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) lets Enterprise Admin Console organizations apply hooks, and Claude Code [2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) added an `Interrupt` hook event. Antigravity CLI [1.5.21](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.21) lets a `PostToolUse` hook replace a tool's output, and Codex CLI [0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0) lets a failing hook block the tool it guards.",
-   "so_what": "review your hook scripts after each update, since they now decide what a tool may do."
+   "title": "Hooks decide more tool calls",
+   "facts": "Claude Code [2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) added an `Interrupt` hook event, and Codex CLI [0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0) lets a failing hook block the tool it guards. Antigravity CLI [1.5.27](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.27) now denies hook `ask` results on tools without a permission entry in headless runs.",
+   "so_what": "review hook scripts before scheduled or headless runs, since they now decide what a tool may do."
   },
   {
-   "tag": "Defaults",
-   "title": "Defaults move under your settings",
-   "facts": "Claude Code [2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) moves auto-compact to about 400K on most 1M models, and Antigravity CLI [1.5.26](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.26) makes MCP tools load lazily by default.",
-   "so_what": "pin the settings you depend on, since a new default can change cost or results after an update."
+   "tag": "Changes",
+   "title": "Scripts face defaults and removals",
+   "facts": "Claude Code [2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) makes accept edits mode ask before every `mv`, and Codex CLI [0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0) removes `codex cloud` and `codex apply` in favor of `codex exec --cloud`. Antigravity CLI [1.5.26](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.26) made MCP tools load lazily and removed the `request review` preset.",
+   "so_what": "check scripts and scheduled runs for `mv`, `codex cloud` and `request review` before their next run."
   },
   {
-   "tag": "Failures",
-   "title": "Failure handling differs by tool",
-   "facts": "Claude Code [2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) exits 1 when auto mode cannot check an action, and Antigravity CLI [1.5.25](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25) lets a tool call through when its `PreToolUse` hook is broken. Antigravity CLI [1.5.24](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.24) fixed non-strict modes that skipped checks on sensitive paths.",
-   "so_what": "test what each tool does when a check fails, and make your own safety gates explicitly deny."
+   "tag": "Deadline",
+   "title": "Claude Desktop drops four settings on Dec 17",
+   "facts": "Claude Code [2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) adds startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as `chatTabEnabled`. Claude Code [2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) exits 1 when auto mode cannot check an action.",
+   "so_what": "remove those settings before the date, and check any script that reads auto mode's exit code."
   }
  ],
- "watch_next": "Claude Code after 2.1.339 and Antigravity CLI after 1.5.26 are the next stable releases to check. Kilo Code v7.8.43 and v7.8.44 are pre-releases, so watch for the stable Kilo Code release that follows them. Codex CLI and OpenCode have no newer stable tag."
+ "watch_next": "Claude Code after 2.1.340, Antigravity CLI after 1.5.27 and Codex CLI after 0.175.0 are the next stable releases to check. Kilo Code v7.8.43 and v7.8.44 are pre-releases, so watch for the stable Kilo Code release that follows them. OpenCode has no newer stable tag."
 }

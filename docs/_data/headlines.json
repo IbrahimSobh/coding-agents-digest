@@ -488,5 +488,10 @@
   "updated": "2026-12-08T23:40+02:00",
   "window": "Dec 1 to Dec 8, 2026",
   "headline": "Defaults and failure handling changed across tools, and Claude Code 2.1.339 and Antigravity 1.5.26 add more of both."
+ },
+ {
+  "updated": "2026-12-09T08:40+02:00",
+  "window": "Dec 2 to Dec 9, 2026",
+  "headline": "Claude Code 2.1.340 sets a Dec 17 settings deadline, and Codex CLI 0.175.0 removes its cloud commands."
  }
 ]

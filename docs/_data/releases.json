@@ -673,5 +673,10 @@
   "tool": "codex",
   "tag": "rust-v0.175.0",
   "date": "2026-12-09"
+ },
+ {
+  "tool": "claude-code",
+  "tag": "v2.1.341",
+  "date": "2026-12-09"
  }
 ]

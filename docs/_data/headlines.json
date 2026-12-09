@@ -493,5 +493,10 @@
   "updated": "2026-12-09T08:40+02:00",
   "window": "Dec 2 to Dec 9, 2026",
   "headline": "Claude Code 2.1.340 sets a Dec 17 settings deadline, and Codex CLI 0.175.0 removes its cloud commands."
+ },
+ {
+  "updated": "2026-12-09T23:40+02:00",
+  "window": "Dec 2 to Dec 9, 2026",
+  "headline": "Claude Code 2.1.341 changes sandbox login access and stops claude -p on account switches, after 2.1.340 set a Dec 17 settings deadline."
  }
 ]

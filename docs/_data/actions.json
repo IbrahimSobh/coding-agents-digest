@@ -908,5 +908,44 @@
   "flagged": "2026-12-09",
   "category": "removed",
   "dismissed": false
+ },
+ {
+  "id": "claude-code-2.1.341-windows-hook-backslashes",
+  "tool": "claude-code",
+  "version": "2.1.341",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+  "title": "Windows Bash refuses commands with doubled backslashes from a hook",
+  "affects": "Windows users with a `PreToolUse` hook that doubles backslashes in Bash commands.",
+  "do": "Remove that `PreToolUse` hook, since it isn't needed since 2.1.340 and can make `rm` delete the wrong files.",
+  "deadline": null,
+  "flagged": "2026-12-09",
+  "category": "breaks-automation",
+  "dismissed": false
+ },
+ {
+  "id": "claude-code-2.1.341-claude-p-account-switch",
+  "tool": "claude-code",
+  "version": "2.1.341",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+  "title": "`claude -p` stops before it continues another account's session",
+  "affects": "scripts that run `claude -p` to resume a session from another account or API key.",
+  "do": "Add `--allow-account-switch` to the command, or set `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1`, so the script continues.",
+  "deadline": null,
+  "flagged": "2026-12-09",
+  "category": "breaks-automation",
+  "dismissed": false
+ },
+ {
+  "id": "claude-code-2.1.341-sandbox-saved-logins",
+  "tool": "claude-code",
+  "version": "2.1.341",
+  "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+  "title": "Sandboxed commands no longer read saved SSH and cloud logins",
+  "affects": "users whose sandboxed commands need saved SSH or cloud logins.",
+  "do": "Add the paths you need to `sandbox.filesystem.allowRead`, or set `sandbox.credentials.preset` to `\"none\"`.",
+  "deadline": null,
+  "flagged": "2026-12-09",
+  "category": "removed",
+  "dismissed": false
  }
 ]

@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-09T08:40+02:00",
- "updated_label": "Dec 9, 08:40",
+ "updated": "2026-12-09T23:40+02:00",
+ "updated_label": "Dec 9, 23:40",
  "window": "Dec 2 to Dec 9, 2026",
- "headline": "Claude Code 2.1.340 sets a Dec 17 settings deadline, and Codex CLI 0.175.0 removes its cloud commands.",
+ "headline": "Claude Code 2.1.341 changes sandbox login access and stops claude -p on account switches, after 2.1.340 set a Dec 17 settings deadline.",
  "themes": [
   {
    "tag": "Hooks",
    "title": "Hooks decide more tool calls",
-   "facts": "Claude Code [2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) added an `Interrupt` hook event, and Codex CLI [0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0) lets a failing hook block the tool it guards. Antigravity CLI [1.5.27](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.27) now denies hook `ask` results on tools without a permission entry in headless runs.",
+   "facts": "Claude Code [2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) makes Windows Bash refuse commands whose backslashes a `PreToolUse` hook doubled, and Antigravity CLI [1.5.27](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.27) now denies hook `ask` results in headless runs.",
    "so_what": "review hook scripts before scheduled or headless runs, since they now decide what a tool may do."
   },
   {
    "tag": "Changes",
    "title": "Scripts face defaults and removals",
-   "facts": "Claude Code [2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) makes accept edits mode ask before every `mv`, and Codex CLI [0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0) removes `codex cloud` and `codex apply` in favor of `codex exec --cloud`. Antigravity CLI [1.5.26](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.26) made MCP tools load lazily and removed the `request review` preset.",
-   "so_what": "check scripts and scheduled runs for `mv`, `codex cloud` and `request review` before their next run."
+   "facts": "Claude Code [2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) stops sandboxed commands from reading saved SSH and cloud logins by default, and Claude Code [2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) makes accept edits mode ask before every `mv`. Codex CLI [0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0) removes `codex cloud` and `codex apply` in favor of `codex exec --cloud`.",
+   "so_what": "check sandbox settings, scripts and scheduled runs for `mv`, `codex cloud` and saved logins before their next run."
   },
   {
    "tag": "Deadline",
@@ -23,5 +23,5 @@
    "so_what": "remove those settings before the date, and check any script that reads auto mode's exit code."
   }
  ],
- "watch_next": "Claude Code after 2.1.340, Antigravity CLI after 1.5.27 and Codex CLI after 0.175.0 are the next stable releases to check. Kilo Code v7.8.43 and v7.8.44 are pre-releases, so watch for the stable Kilo Code release that follows them. OpenCode has no newer stable tag."
+ "watch_next": "Claude Code after 2.1.341, Antigravity CLI after 1.5.27 and Codex CLI after 0.175.0 are the next stable releases to check. Kilo Code v7.8.43 and v7.8.44 are pre-releases, so watch for the stable Kilo Code release that follows them. OpenCode has no newer stable tag."
 }

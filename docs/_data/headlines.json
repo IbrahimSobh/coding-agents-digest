@@ -1,507 +1,512 @@
 [
- {
-  "updated": "2026-10-22T07:42+03:00",
-  "window": "Oct 15 to Oct 22, 2026",
-  "headline": "The agents got more autonomous and more careful, and their plugin systems got stricter."
- },
- {
-  "updated": "2026-10-22T17:18+03:00",
-  "window": "Oct 15 to Oct 22, 2026",
-  "headline": "The agents got more autonomous and more careful, and their plugin systems got stricter."
- },
- {
-  "updated": "2026-10-22T20:08+03:00",
-  "window": "Oct 15 to Oct 22, 2026",
-  "headline": "The agents got more autonomous and more careful, and their plugin systems got stricter."
- },
- {
-  "updated": "2026-10-23T08:12+03:00",
-  "window": "Oct 16 to Oct 23, 2026",
-  "headline": "Coding agents tightened sandboxes and MCP handling this week, and some defaults now behave differently."
- },
- {
-  "updated": "2026-10-23T20:11+03:00",
-  "window": "Oct 16 to Oct 23, 2026",
-  "headline": "Coding agents tightened sandboxes and MCP handling this week, and some defaults now behave differently."
- },
- {
-  "updated": "2026-10-23T22:09+03:00",
-  "window": "Oct 16 to Oct 23, 2026",
-  "headline": "Coding agents tightened sandboxes and MCP handling this week, and some defaults now behave differently."
- },
- {
-  "updated": "2026-10-24T08:11+03:00",
-  "window": "Oct 17 to Oct 24, 2026",
-  "headline": "Claude Code 2.1.310 and Antigravity CLI 1.4.7 shipped, and agy's plugin sign-in change needs one action."
- },
- {
-  "updated": "2026-10-24T22:11+03:00",
-  "window": "Oct 17 to Oct 24, 2026",
-  "headline": "Claude Code 2.1.310 and Antigravity CLI 1.4.7 shipped, and agy's plugin sign-in change needs one action."
- },
- {
-  "updated": "2026-10-25T08:11+03:00",
-  "window": "Oct 18 to Oct 25, 2026",
-  "headline": "Claude Code 2.1.310 and Antigravity CLI 1.4.7 shipped, and agy's plugin sign-in change needs one action."
- },
- {
-  "updated": "2026-10-25T22:11+03:00",
-  "window": "Oct 18 to Oct 25, 2026",
-  "headline": "Claude Code 2.1.310 and Antigravity CLI 1.4.7 shipped, and agy's plugin sign-in change needs one action."
- },
- {
-  "updated": "2026-10-26T08:12+03:00",
-  "window": "Oct 19 to Oct 26, 2026",
-  "headline": "Claude Code 2.1.310 and Antigravity CLI 1.4.7 shipped, and agy's plugin sign-in change needs one action."
- },
- {
-  "updated": "2026-10-26T22:12+03:00",
-  "window": "Oct 19 to Oct 26, 2026",
-  "headline": "Claude Code 2.1.310 and Antigravity CLI 1.4.7 shipped, and agy's plugin sign-in change needs one action."
- },
- {
-  "updated": "2026-10-27T08:12+03:00",
-  "window": "Oct 20 to Oct 27, 2026",
-  "headline": "Claude Code 2.1.311 and Kilo Code 7.8.18 shipped, and Kilo's MCP update breaks remote servers that redirect, so check their URLs."
- },
- {
-  "updated": "2026-10-27T22:12+03:00",
-  "window": "Oct 20 to Oct 27, 2026",
-  "headline": "Claude Code 2.1.311 and Kilo Code 7.8.18 shipped, and Kilo's MCP update breaks remote servers that redirect, so check their URLs."
- },
- {
-  "updated": "2026-10-28T08:11+03:00",
-  "window": "Oct 21 to Oct 28, 2026",
-  "headline": "Claude Code 2.1.312 and Codex 0.165.0 shipped, and both now change defaults, so check the model-switch and memory settings."
- },
- {
-  "updated": "2026-10-28T22:12+03:00",
-  "window": "Oct 21 to Oct 28, 2026",
-  "headline": "Claude Code 2.1.312 and Codex 0.165.0 changed defaults, and Antigravity CLI 1.4.9 now needs separate approval for Google apps."
- },
- {
-  "updated": "2026-10-29T08:11+03:00",
-  "window": "Oct 22 to Oct 29, 2026",
-  "headline": "Claude Code and Codex changed defaults this week, and Antigravity CLI 1.4.9 now needs separate approval for Google apps."
- },
- {
-  "updated": "2026-10-29T22:13+03:00",
-  "window": "Oct 22 to Oct 29, 2026",
-  "headline": "Claude Code and Codex changed defaults this week, and Antigravity CLI 1.4.9 now needs separate approval for Google apps."
- },
- {
-  "updated": "2026-10-30T08:38+02:00",
-  "window": "Oct 23 to Oct 30, 2026",
-  "headline": "Codex drops detached review/start, and headless runs in Claude Code and Antigravity CLI now report failures more clearly."
- },
- {
-  "updated": "2026-10-30T23:41+02:00",
-  "window": "Oct 23 to Oct 30, 2026",
-  "headline": "Codex drops detached review/start, and Antigravity CLI 1.4.12 lets plugins run without an API key set."
- },
- {
-  "updated": "2026-10-31T08:41+02:00",
-  "window": "Oct 24 to Oct 31, 2026",
-  "headline": "Codex drops detached review/start, and Antigravity CLI 1.4.12 lets plugins run without an API key set."
- },
- {
-  "updated": "2026-10-31T23:41+02:00",
-  "window": "Oct 24 to Oct 31, 2026",
-  "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
- },
- {
-  "updated": "2026-11-01T08:41+02:00",
-  "window": "Oct 25 to Nov 1, 2026",
-  "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
- },
- {
-  "updated": "2026-11-01T23:41+02:00",
-  "window": "Oct 25 to Nov 1, 2026",
-  "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
- },
- {
-  "updated": "2026-11-02T08:42+02:00",
-  "window": "Oct 26 to Nov 2, 2026",
-  "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
- },
- {
-  "updated": "2026-11-02T23:41+02:00",
-  "window": "Oct 26 to Nov 2, 2026",
-  "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
- },
- {
-  "updated": "2026-11-03T08:41+02:00",
-  "window": "Oct 27 to Nov 3, 2026",
-  "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
- },
- {
-  "updated": "2026-11-03T23:42+02:00",
-  "window": "Oct 27 to Nov 3, 2026",
-  "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
- },
- {
-  "updated": "2026-11-04T08:41+02:00",
-  "window": "Oct 28 to Nov 4, 2026",
-  "headline": "Antigravity CLI 1.5.0 adds an ACP editor server and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
- },
- {
-  "updated": "2026-11-04T23:41+02:00",
-  "window": "Oct 28 to Nov 4, 2026",
-  "headline": "Antigravity CLI 1.5.0 adds an ACP editor server and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
- },
- {
-  "updated": "2026-11-05T08:41+02:00",
-  "window": "Oct 29 to Nov 5, 2026",
-  "headline": "Antigravity CLI 1.5.0 adds an ACP editor server and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
- },
- {
-  "updated": "2026-11-05T23:41+02:00",
-  "window": "Oct 29 to Nov 5, 2026",
-  "headline": "Antigravity CLI 1.5.0 adds an ACP editor server and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
- },
- {
-  "updated": "2026-11-06T08:41+02:00",
-  "window": "Oct 30 to Nov 6, 2026",
-  "headline": "Antigravity CLI 1.5.2 can deny headless runs under --dangerously-skip-permissions; Opus 4.8 fast mode ends Nov 30."
- },
- {
-  "updated": "2026-11-06T23:41+02:00",
-  "window": "Oct 30 to Nov 6, 2026",
-  "headline": "Claude Code 2.1.319 fixes a Bash permission bypass and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
- },
- {
-  "updated": "2026-11-07T08:41+02:00",
-  "window": "Oct 31 to Nov 7, 2026",
-  "headline": "Claude Code 2.1.319 fixes a Bash permission bypass and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
- },
- {
-  "updated": "2026-11-07T23:41+02:00",
-  "window": "Oct 31 to Nov 7, 2026",
-  "headline": "Claude Code 2.1.319 fixes a Bash permission bypass and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
- },
- {
-  "updated": "2026-11-08T08:41+02:00",
-  "window": "Nov 1 to Nov 8, 2026",
-  "headline": "Claude Code 2.1.319 and Antigravity CLI 1.5.3 fix security holes; headless runs now exit non-zero when refused or cut short."
- },
- {
-  "updated": "2026-11-08T23:41+02:00",
-  "window": "Nov 1 to Nov 8, 2026",
-  "headline": "Claude Code 2.1.319 and Antigravity CLI 1.5.3 fix security holes; headless runs now exit non-zero when refused or cut short."
- },
- {
-  "updated": "2026-11-09T08:41+02:00",
-  "window": "Nov 2 to Nov 9, 2026",
-  "headline": "Claude Code 2.1.319 and Antigravity CLI 1.5.3 fix security holes; headless runs now exit non-zero when refused or cut short."
- },
- {
-  "updated": "2026-11-09T23:41+02:00",
-  "window": "Nov 2 to Nov 9, 2026",
-  "headline": "Claude Code 2.1.319 and Antigravity CLI 1.5.3 fix security holes; headless runs now exit non-zero when refused or cut short."
- },
- {
-  "updated": "2026-11-10T08:42+02:00",
-  "window": "Nov 3 to Nov 10, 2026",
-  "headline": "Security fixes in Claude Code 2.1.319 and Antigravity 1.5.3 lead the week; 1.5.4 adds Auto mode for editors."
- },
- {
-  "updated": "2026-11-10T23:41+02:00",
-  "window": "Nov 3 to Nov 10, 2026",
-  "headline": "Security fixes in Claude Code 2.1.319 and Antigravity 1.5.3 lead the week; 1.5.4 adds Auto mode for editors."
- },
- {
-  "updated": "2026-11-11T08:41+02:00",
-  "window": "Nov 4 to Nov 11, 2026",
-  "headline": "Security fixes in Claude Code 2.1.319 and Antigravity CLI 1.5.3 lead; Antigravity CLI 1.5.5 rejects plain-http remote gateways."
- },
- {
-  "updated": "2026-11-11T23:41+02:00",
-  "window": "Nov 4 to Nov 11, 2026",
-  "headline": "Security fixes in Claude Code 2.1.319 and Antigravity CLI 1.5.3 lead; Antigravity CLI 1.5.6 lets Auto mode ask less often."
- },
- {
-  "updated": "2026-11-12T08:41+02:00",
-  "window": "Nov 5 to Nov 12, 2026",
-  "headline": "Claude Code 2.1.319 security fixes and exit-code changes lead; Fable 5.2 became the default and Codex 0.167.2 changed Vertex tool updates."
- },
- {
-  "updated": "2026-11-12T23:41+02:00",
-  "window": "Nov 5 to Nov 12, 2026",
-  "headline": "Antigravity CLI 1.5.7 makes Auto the default Agent Mode and closes an admin-review bypass, after Claude Code 2.1.319's security fixes."
- },
- {
-  "updated": "2026-11-13T08:42+02:00",
-  "window": "Nov 6 to Nov 13, 2026",
-  "headline": "Claude Code 2.1.323 and Antigravity CLI 1.5.8 close more permission and sandbox gaps, on top of a week of new defaults."
- },
- {
-  "updated": "2026-11-13T23:41+02:00",
-  "window": "Nov 6 to Nov 13, 2026",
-  "headline": "Claude Code 2.1.325 fixes a security issue and asks before sandboxed Bash; Codex 0.169.0 needs --trust for exec runs."
- },
- {
-  "updated": "2026-11-14T08:41+02:00",
-  "window": "Nov 7 to Nov 14, 2026",
-  "headline": "Claude Code 2.1.325 and Antigravity CLI 1.5.8 close security gaps; unattended runs now need explicit trust settings."
- },
- {
-  "updated": "2026-11-14T23:41+02:00",
-  "window": "Nov 7 to Nov 14, 2026",
-  "headline": "Antigravity CLI 1.5.9 and Claude Code 2.1.325 close security gaps; unattended runs now need explicit trust settings."
- },
- {
-  "updated": "2026-11-15T08:41+02:00",
-  "window": "Nov 8 to Nov 15, 2026",
-  "headline": "Antigravity CLI 1.5.9 and Claude Code 2.1.325 close security gaps; unattended runs now need explicit trust settings."
- },
- {
-  "updated": "2026-11-15T23:41+02:00",
-  "window": "Nov 8 to Nov 15, 2026",
-  "headline": "Antigravity CLI 1.5.9 and Claude Code 2.1.325 close security gaps; unattended runs now need explicit trust settings."
- },
- {
-  "updated": "2026-11-16T08:41+02:00",
-  "window": "Nov 9 to Nov 16, 2026",
-  "headline": "Antigravity CLI 1.5.9 and Claude Code 2.1.325 close security gaps; unattended runs now need explicit trust settings."
- },
- {
-  "updated": "2026-11-16T23:41+02:00",
-  "window": "Nov 9 to Nov 16, 2026",
-  "headline": "Antigravity CLI 1.5.9 and Claude Code 2.1.325 close security gaps; unattended runs now need explicit trust settings."
- },
- {
-  "updated": "2026-11-17T08:41+02:00",
-  "window": "Nov 10 to Nov 17, 2026",
-  "headline": "Claude Code 2.1.326 and Antigravity CLI 1.5.10 change sandbox and approval defaults, so unattended jobs may need settings."
- },
- {
-  "updated": "2026-11-17T23:41+02:00",
-  "window": "Nov 10 to Nov 17, 2026",
-  "headline": "Claude Code 2.1.326 and Antigravity CLI 1.5.10 change sandbox and approval defaults, so unattended jobs may need settings."
- },
- {
-  "updated": "2026-11-18T08:41+02:00",
-  "window": "Nov 11 to Nov 18, 2026",
-  "headline": "Claude Code 2.1.327 changes auto-mode allow rules and shell startup timing, and Codex 0.170.0 adds realtime WebRTC voice."
- },
- {
-  "updated": "2026-11-18T23:41+02:00",
-  "window": "Nov 11 to Nov 18, 2026",
-  "headline": "Claude Code 2.1.327 changes auto-mode allow rules and shell startup timing, and Codex 0.170.0 adds realtime WebRTC voice."
- },
- {
-  "updated": "2026-11-19T08:41+02:00",
-  "window": "Nov 12 to Nov 19, 2026",
-  "headline": "Claude Code 2.1.327 changes auto-mode allow rules and shell startup timing, and Codex 0.170.0 adds realtime WebRTC voice."
- },
- {
-  "updated": "2026-11-19T23:41+02:00",
-  "window": "Nov 12 to Nov 19, 2026",
-  "headline": "Claude Code 2.1.328 fixes two security issues, and Antigravity CLI 1.5.12 adds Gemini 4 Neon and split view."
- },
- {
-  "updated": "2026-11-20T08:42+02:00",
-  "window": "Nov 13 to Nov 20, 2026",
-  "headline": "Claude Code 2.1.329 changes scheduled tasks and Code Mode hooks, and Codex 0.171.0 makes GPT-6.2 Sol the default model."
- },
- {
-  "updated": "2026-11-20T23:41+02:00",
-  "window": "Nov 13 to Nov 20, 2026",
-  "headline": "Claude Code 2.1.329 changes scheduled tasks and Code Mode hooks, and Codex 0.171.0 makes GPT-6.2 Sol the default model."
- },
- {
-  "updated": "2026-11-21T08:41+02:00",
-  "window": "Nov 14 to Nov 21, 2026",
-  "headline": "Claude Code 2.1.329 resets saved scheduled tasks, and Codex 0.171.0 makes GPT-6.2 Sol the default model."
- },
- {
-  "updated": "2026-11-21T23:41+02:00",
-  "window": "Nov 14 to Nov 21, 2026",
-  "headline": "Antigravity CLI 1.5.14 fixes a Windows credential leak, and Claude Code 2.1.330 adds the easel chart mod."
- },
- {
-  "updated": "2026-11-22T08:41+02:00",
-  "window": "Nov 15 to Nov 22, 2026",
-  "headline": "Antigravity CLI 1.5.14 fixes a Windows credential leak, and Claude Code 2.1.330 adds the easel chart mod."
- },
- {
-  "updated": "2026-11-22T23:41+02:00",
-  "window": "Nov 15 to Nov 22, 2026",
-  "headline": "Antigravity CLI 1.5.14 fixes a Windows credential leak, and Claude Code 2.1.330 adds the easel chart mod."
- },
- {
-  "updated": "2026-11-23T08:41+02:00",
-  "window": "Nov 16 to Nov 23, 2026",
-  "headline": "Antigravity CLI 1.5.14 fixes a Windows credential leak, and Claude Code 2.1.330 adds the easel chart mod."
- },
- {
-  "updated": "2026-11-23T23:41+02:00",
-  "window": "Nov 16 to Nov 23, 2026",
-  "headline": "Claude Code 2.1.331 turns on marketplace auto-update from November 30, and Antigravity CLI 1.5.15 lowers the default Orchestrator effort."
- },
- {
-  "updated": "2026-11-24T08:41+02:00",
-  "window": "Nov 17 to Nov 24, 2026",
-  "headline": "Claude Code marketplace auto-update starts November 30, while Antigravity CLI 1.5.16 and Codex 0.172.0 add resume and MCP startup changes."
- },
- {
-  "updated": "2026-11-24T23:41+02:00",
-  "window": "Nov 17 to Nov 24, 2026",
-  "headline": "Claude Code marketplace auto-update starts November 30, while Antigravity CLI 1.5.16 and Codex 0.172.0 add resume and MCP startup changes."
- },
- {
-  "updated": "2026-11-25T08:41+02:00",
-  "window": "Nov 18 to Nov 25, 2026",
-  "headline": "Claude Code 2.1.332 starts some cloud sessions in auto mode, and marketplace auto-update begins November 30 unless you opt out."
- },
- {
-  "updated": "2026-11-25T23:41+02:00",
-  "window": "Nov 18 to Nov 25, 2026",
-  "headline": "Antigravity CLI 1.5.17 closes a sensitive-file approval bypass, and marketplace auto-update starts November 30 unless you opt out."
- },
- {
-  "updated": "2026-11-26T08:41+02:00",
-  "window": "Nov 19 to Nov 26, 2026",
-  "headline": "Security fixes led the week, and new defaults in Codex, Kilo Code and Claude Code changed what runs out of the box."
- },
- {
-  "updated": "2026-11-26T23:41+02:00",
-  "window": "Nov 19 to Nov 26, 2026",
-  "headline": "Security fixes led the week, and new defaults in Codex, Kilo Code and Claude Code changed what runs out of the box."
- },
- {
-  "updated": "2026-11-27T08:40+02:00",
-  "window": "Nov 20 to Nov 27, 2026",
-  "headline": "Security fixes and new defaults led the week, and auto mode now asks less in Antigravity CLI and Claude Code."
- },
- {
-  "updated": "2026-11-27T23:41+02:00",
-  "window": "Nov 20 to Nov 27, 2026",
-  "headline": "Security fixes and new defaults led the week, and auto mode now asks less in Antigravity CLI and Claude Code."
- },
- {
-  "updated": "2026-11-28T08:41+02:00",
-  "window": "Nov 21 to Nov 28, 2026",
-  "headline": "Security fixes and new defaults led the week, and auto mode now asks less in Antigravity CLI and Claude Code."
- },
- {
-  "updated": "2026-11-28T23:41+02:00",
-  "window": "Nov 21 to Nov 28, 2026",
-  "headline": "Security fixes and new defaults led the week, and Antigravity CLI 1.5.19 added conversation cleanup and a transcript mode."
- },
- {
-  "updated": "2026-11-29T08:41+02:00",
-  "window": "Nov 22 to Nov 29, 2026",
-  "headline": "Antigravity CLI 1.5.20 adds conversation compaction, and Claude Code's marketplace auto-update starts tomorrow, November 30."
- },
- {
-  "updated": "2026-11-29T23:41+02:00",
-  "window": "Nov 22 to Nov 29, 2026",
-  "headline": "Antigravity CLI 1.5.20 adds conversation compaction, and Claude Code's marketplace auto-update starts tomorrow, November 30."
- },
- {
-  "updated": "2026-11-30T08:41+02:00",
-  "window": "Nov 23 to Nov 30, 2026",
-  "headline": "Claude Code's managed marketplace auto-update starts today, November 30, and Antigravity CLI 1.5.20 added conversation compaction."
- },
- {
-  "updated": "2026-11-30T23:41+02:00",
-  "window": "Nov 23 to Nov 30, 2026",
-  "headline": "Claude Code's managed marketplace auto-update starts today, November 30, and Antigravity CLI 1.5.20 added conversation compaction."
- },
- {
-  "updated": "2026-12-01T08:41+02:00",
-  "window": "Nov 24 to Dec 1, 2026",
-  "headline": "Claude Code 2.1.333 can break scripts with two changes; Antigravity CLI 1.5.17 closed a sensitive-file approval bypass."
- },
- {
-  "updated": "2026-12-01T23:41+02:00",
-  "window": "Nov 24 to Dec 1, 2026",
-  "headline": "Claude Code 2.1.333 can break scripts with two changes; Antigravity CLI 1.5.17 closed a sensitive-file approval bypass."
- },
- {
-  "updated": "2026-12-02T08:42+02:00",
-  "window": "Nov 25 to Dec 2, 2026",
-  "headline": "Hooks gained power in three tools this week, while Claude Code 2.1.333 can break scripts with two changes."
- },
- {
-  "updated": "2026-12-02T23:41+02:00",
-  "window": "Nov 25 to Dec 2, 2026",
-  "headline": "Hooks gained power in three tools this week, while Claude Code 2.1.333 can break scripts with two changes."
- },
- {
-  "updated": "2026-12-03T08:41+02:00",
-  "window": "Nov 26 to Dec 3, 2026",
-  "headline": "Hooks gained power in three tools this week, and Claude Code 2.1.333 can still break launch scripts."
- },
- {
-  "updated": "2026-12-03T23:41+02:00",
-  "window": "Nov 26 to Dec 3, 2026",
-  "headline": "Claude Code 2.1.336 lets organizations apply hooks, and plugin validators now check more in two tools."
- },
- {
-  "updated": "2026-12-04T08:40+02:00",
-  "window": "Nov 27 to Dec 4, 2026",
-  "headline": "Hooks now gate or rewrite tool calls in three tools, and Claude Code 2.1.336 lets organizations apply them."
- },
- {
-  "updated": "2026-12-04T23:40+02:00",
-  "window": "Nov 27 to Dec 4, 2026",
-  "headline": "Claude Code 2.1.337 makes failed auto-mode checks exit 1 in scripts, and Antigravity CLI 1.5.24 fixes permission bypasses."
- },
- {
-  "updated": "2026-12-05T08:40+02:00",
-  "window": "Nov 28 to Dec 5, 2026",
-  "headline": "Hooks now decide what tools may do in three tools, and Antigravity CLI 1.5.25 makes broken hooks fail open."
- },
- {
-  "updated": "2026-12-05T23:40+02:00",
-  "window": "Nov 28 to Dec 5, 2026",
-  "headline": "Hooks now decide what tools may do in three tools, and Antigravity CLI 1.5.25 makes broken hooks fail open."
- },
- {
-  "updated": "2026-12-06T08:40+02:00",
-  "window": "Nov 29 to Dec 6, 2026",
-  "headline": "Hooks gained more control in three tools, and each tool handles a failed check differently."
- },
- {
-  "updated": "2026-12-06T23:40+02:00",
-  "window": "Nov 29 to Dec 6, 2026",
-  "headline": "Hooks gained more control in three tools, and each tool handles a failed check differently."
- },
- {
-  "updated": "2026-12-07T08:40+02:00",
-  "window": "Nov 30 to Dec 7, 2026",
-  "headline": "Hooks gained more control in three tools, and each tool handles a failed check differently."
- },
- {
-  "updated": "2026-12-07T23:40+02:00",
-  "window": "Nov 30 to Dec 7, 2026",
-  "headline": "Hooks gained more control in three tools, and each tool handles a failed check differently."
- },
- {
-  "updated": "2026-12-08T08:40+02:00",
-  "window": "Dec 1 to Dec 8, 2026",
-  "headline": "Defaults and failure handling changed across tools, and Claude Code 2.1.339 and Antigravity 1.5.26 add more of both."
- },
- {
-  "updated": "2026-12-08T23:40+02:00",
-  "window": "Dec 1 to Dec 8, 2026",
-  "headline": "Defaults and failure handling changed across tools, and Claude Code 2.1.339 and Antigravity 1.5.26 add more of both."
- },
- {
-  "updated": "2026-12-09T08:40+02:00",
-  "window": "Dec 2 to Dec 9, 2026",
-  "headline": "Claude Code 2.1.340 sets a Dec 17 settings deadline, and Codex CLI 0.175.0 removes its cloud commands."
- },
- {
-  "updated": "2026-12-09T23:40+02:00",
-  "window": "Dec 2 to Dec 9, 2026",
-  "headline": "Claude Code 2.1.341 changes sandbox login access and stops claude -p on account switches, after 2.1.340 set a Dec 17 settings deadline."
- },
- {
-  "updated": "2026-12-10T08:40+02:00",
-  "window": "Dec 3 to Dec 10, 2026",
-  "headline": "Claude Code 2.1.341 changes sandbox login access and stops claude -p on account switches, after 2.1.340 set a Dec 17 settings deadline."
- }
+  {
+    "updated": "2026-10-22T07:42+03:00",
+    "window": "Oct 15 to Oct 22, 2026",
+    "headline": "The agents got more autonomous and more careful, and their plugin systems got stricter."
+  },
+  {
+    "updated": "2026-10-22T17:18+03:00",
+    "window": "Oct 15 to Oct 22, 2026",
+    "headline": "The agents got more autonomous and more careful, and their plugin systems got stricter."
+  },
+  {
+    "updated": "2026-10-22T20:08+03:00",
+    "window": "Oct 15 to Oct 22, 2026",
+    "headline": "The agents got more autonomous and more careful, and their plugin systems got stricter."
+  },
+  {
+    "updated": "2026-10-23T08:12+03:00",
+    "window": "Oct 16 to Oct 23, 2026",
+    "headline": "Coding agents tightened sandboxes and MCP handling this week, and some defaults now behave differently."
+  },
+  {
+    "updated": "2026-10-23T20:11+03:00",
+    "window": "Oct 16 to Oct 23, 2026",
+    "headline": "Coding agents tightened sandboxes and MCP handling this week, and some defaults now behave differently."
+  },
+  {
+    "updated": "2026-10-23T22:09+03:00",
+    "window": "Oct 16 to Oct 23, 2026",
+    "headline": "Coding agents tightened sandboxes and MCP handling this week, and some defaults now behave differently."
+  },
+  {
+    "updated": "2026-10-24T08:11+03:00",
+    "window": "Oct 17 to Oct 24, 2026",
+    "headline": "Claude Code 2.1.310 and Antigravity CLI 1.4.7 shipped, and agy's plugin sign-in change needs one action."
+  },
+  {
+    "updated": "2026-10-24T22:11+03:00",
+    "window": "Oct 17 to Oct 24, 2026",
+    "headline": "Claude Code 2.1.310 and Antigravity CLI 1.4.7 shipped, and agy's plugin sign-in change needs one action."
+  },
+  {
+    "updated": "2026-10-25T08:11+03:00",
+    "window": "Oct 18 to Oct 25, 2026",
+    "headline": "Claude Code 2.1.310 and Antigravity CLI 1.4.7 shipped, and agy's plugin sign-in change needs one action."
+  },
+  {
+    "updated": "2026-10-25T22:11+03:00",
+    "window": "Oct 18 to Oct 25, 2026",
+    "headline": "Claude Code 2.1.310 and Antigravity CLI 1.4.7 shipped, and agy's plugin sign-in change needs one action."
+  },
+  {
+    "updated": "2026-10-26T08:12+03:00",
+    "window": "Oct 19 to Oct 26, 2026",
+    "headline": "Claude Code 2.1.310 and Antigravity CLI 1.4.7 shipped, and agy's plugin sign-in change needs one action."
+  },
+  {
+    "updated": "2026-10-26T22:12+03:00",
+    "window": "Oct 19 to Oct 26, 2026",
+    "headline": "Claude Code 2.1.310 and Antigravity CLI 1.4.7 shipped, and agy's plugin sign-in change needs one action."
+  },
+  {
+    "updated": "2026-10-27T08:12+03:00",
+    "window": "Oct 20 to Oct 27, 2026",
+    "headline": "Claude Code 2.1.311 and Kilo Code 7.8.18 shipped, and Kilo's MCP update breaks remote servers that redirect, so check their URLs."
+  },
+  {
+    "updated": "2026-10-27T22:12+03:00",
+    "window": "Oct 20 to Oct 27, 2026",
+    "headline": "Claude Code 2.1.311 and Kilo Code 7.8.18 shipped, and Kilo's MCP update breaks remote servers that redirect, so check their URLs."
+  },
+  {
+    "updated": "2026-10-28T08:11+03:00",
+    "window": "Oct 21 to Oct 28, 2026",
+    "headline": "Claude Code 2.1.312 and Codex 0.165.0 shipped, and both now change defaults, so check the model-switch and memory settings."
+  },
+  {
+    "updated": "2026-10-28T22:12+03:00",
+    "window": "Oct 21 to Oct 28, 2026",
+    "headline": "Claude Code 2.1.312 and Codex 0.165.0 changed defaults, and Antigravity CLI 1.4.9 now needs separate approval for Google apps."
+  },
+  {
+    "updated": "2026-10-29T08:11+03:00",
+    "window": "Oct 22 to Oct 29, 2026",
+    "headline": "Claude Code and Codex changed defaults this week, and Antigravity CLI 1.4.9 now needs separate approval for Google apps."
+  },
+  {
+    "updated": "2026-10-29T22:13+03:00",
+    "window": "Oct 22 to Oct 29, 2026",
+    "headline": "Claude Code and Codex changed defaults this week, and Antigravity CLI 1.4.9 now needs separate approval for Google apps."
+  },
+  {
+    "updated": "2026-10-30T08:38+02:00",
+    "window": "Oct 23 to Oct 30, 2026",
+    "headline": "Codex drops detached review/start, and headless runs in Claude Code and Antigravity CLI now report failures more clearly."
+  },
+  {
+    "updated": "2026-10-30T23:41+02:00",
+    "window": "Oct 23 to Oct 30, 2026",
+    "headline": "Codex drops detached review/start, and Antigravity CLI 1.4.12 lets plugins run without an API key set."
+  },
+  {
+    "updated": "2026-10-31T08:41+02:00",
+    "window": "Oct 24 to Oct 31, 2026",
+    "headline": "Codex drops detached review/start, and Antigravity CLI 1.4.12 lets plugins run without an API key set."
+  },
+  {
+    "updated": "2026-10-31T23:41+02:00",
+    "window": "Oct 24 to Oct 31, 2026",
+    "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
+  },
+  {
+    "updated": "2026-11-01T08:41+02:00",
+    "window": "Oct 25 to Nov 1, 2026",
+    "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
+  },
+  {
+    "updated": "2026-11-01T23:41+02:00",
+    "window": "Oct 25 to Nov 1, 2026",
+    "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
+  },
+  {
+    "updated": "2026-11-02T08:42+02:00",
+    "window": "Oct 26 to Nov 2, 2026",
+    "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
+  },
+  {
+    "updated": "2026-11-02T23:41+02:00",
+    "window": "Oct 26 to Nov 2, 2026",
+    "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
+  },
+  {
+    "updated": "2026-11-03T08:41+02:00",
+    "window": "Oct 27 to Nov 3, 2026",
+    "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
+  },
+  {
+    "updated": "2026-11-03T23:42+02:00",
+    "window": "Oct 27 to Nov 3, 2026",
+    "headline": "Claude Code 2.1.316 ends Opus 4.8 fast mode on November 30, and Codex drops detached review/start."
+  },
+  {
+    "updated": "2026-11-04T08:41+02:00",
+    "window": "Oct 28 to Nov 4, 2026",
+    "headline": "Antigravity CLI 1.5.0 adds an ACP editor server and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
+  },
+  {
+    "updated": "2026-11-04T23:41+02:00",
+    "window": "Oct 28 to Nov 4, 2026",
+    "headline": "Antigravity CLI 1.5.0 adds an ACP editor server and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
+  },
+  {
+    "updated": "2026-11-05T08:41+02:00",
+    "window": "Oct 29 to Nov 5, 2026",
+    "headline": "Antigravity CLI 1.5.0 adds an ACP editor server and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
+  },
+  {
+    "updated": "2026-11-05T23:41+02:00",
+    "window": "Oct 29 to Nov 5, 2026",
+    "headline": "Antigravity CLI 1.5.0 adds an ACP editor server and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
+  },
+  {
+    "updated": "2026-11-06T08:41+02:00",
+    "window": "Oct 30 to Nov 6, 2026",
+    "headline": "Antigravity CLI 1.5.2 can deny headless runs under --dangerously-skip-permissions; Opus 4.8 fast mode ends Nov 30."
+  },
+  {
+    "updated": "2026-11-06T23:41+02:00",
+    "window": "Oct 30 to Nov 6, 2026",
+    "headline": "Claude Code 2.1.319 fixes a Bash permission bypass and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
+  },
+  {
+    "updated": "2026-11-07T08:41+02:00",
+    "window": "Oct 31 to Nov 7, 2026",
+    "headline": "Claude Code 2.1.319 fixes a Bash permission bypass and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
+  },
+  {
+    "updated": "2026-11-07T23:41+02:00",
+    "window": "Oct 31 to Nov 7, 2026",
+    "headline": "Claude Code 2.1.319 fixes a Bash permission bypass and changes headless exit codes; Opus 4.8 fast mode ends Nov 30."
+  },
+  {
+    "updated": "2026-11-08T08:41+02:00",
+    "window": "Nov 1 to Nov 8, 2026",
+    "headline": "Claude Code 2.1.319 and Antigravity CLI 1.5.3 fix security holes; headless runs now exit non-zero when refused or cut short."
+  },
+  {
+    "updated": "2026-11-08T23:41+02:00",
+    "window": "Nov 1 to Nov 8, 2026",
+    "headline": "Claude Code 2.1.319 and Antigravity CLI 1.5.3 fix security holes; headless runs now exit non-zero when refused or cut short."
+  },
+  {
+    "updated": "2026-11-09T08:41+02:00",
+    "window": "Nov 2 to Nov 9, 2026",
+    "headline": "Claude Code 2.1.319 and Antigravity CLI 1.5.3 fix security holes; headless runs now exit non-zero when refused or cut short."
+  },
+  {
+    "updated": "2026-11-09T23:41+02:00",
+    "window": "Nov 2 to Nov 9, 2026",
+    "headline": "Claude Code 2.1.319 and Antigravity CLI 1.5.3 fix security holes; headless runs now exit non-zero when refused or cut short."
+  },
+  {
+    "updated": "2026-11-10T08:42+02:00",
+    "window": "Nov 3 to Nov 10, 2026",
+    "headline": "Security fixes in Claude Code 2.1.319 and Antigravity 1.5.3 lead the week; 1.5.4 adds Auto mode for editors."
+  },
+  {
+    "updated": "2026-11-10T23:41+02:00",
+    "window": "Nov 3 to Nov 10, 2026",
+    "headline": "Security fixes in Claude Code 2.1.319 and Antigravity 1.5.3 lead the week; 1.5.4 adds Auto mode for editors."
+  },
+  {
+    "updated": "2026-11-11T08:41+02:00",
+    "window": "Nov 4 to Nov 11, 2026",
+    "headline": "Security fixes in Claude Code 2.1.319 and Antigravity CLI 1.5.3 lead; Antigravity CLI 1.5.5 rejects plain-http remote gateways."
+  },
+  {
+    "updated": "2026-11-11T23:41+02:00",
+    "window": "Nov 4 to Nov 11, 2026",
+    "headline": "Security fixes in Claude Code 2.1.319 and Antigravity CLI 1.5.3 lead; Antigravity CLI 1.5.6 lets Auto mode ask less often."
+  },
+  {
+    "updated": "2026-11-12T08:41+02:00",
+    "window": "Nov 5 to Nov 12, 2026",
+    "headline": "Claude Code 2.1.319 security fixes and exit-code changes lead; Fable 5.2 became the default and Codex 0.167.2 changed Vertex tool updates."
+  },
+  {
+    "updated": "2026-11-12T23:41+02:00",
+    "window": "Nov 5 to Nov 12, 2026",
+    "headline": "Antigravity CLI 1.5.7 makes Auto the default Agent Mode and closes an admin-review bypass, after Claude Code 2.1.319's security fixes."
+  },
+  {
+    "updated": "2026-11-13T08:42+02:00",
+    "window": "Nov 6 to Nov 13, 2026",
+    "headline": "Claude Code 2.1.323 and Antigravity CLI 1.5.8 close more permission and sandbox gaps, on top of a week of new defaults."
+  },
+  {
+    "updated": "2026-11-13T23:41+02:00",
+    "window": "Nov 6 to Nov 13, 2026",
+    "headline": "Claude Code 2.1.325 fixes a security issue and asks before sandboxed Bash; Codex 0.169.0 needs --trust for exec runs."
+  },
+  {
+    "updated": "2026-11-14T08:41+02:00",
+    "window": "Nov 7 to Nov 14, 2026",
+    "headline": "Claude Code 2.1.325 and Antigravity CLI 1.5.8 close security gaps; unattended runs now need explicit trust settings."
+  },
+  {
+    "updated": "2026-11-14T23:41+02:00",
+    "window": "Nov 7 to Nov 14, 2026",
+    "headline": "Antigravity CLI 1.5.9 and Claude Code 2.1.325 close security gaps; unattended runs now need explicit trust settings."
+  },
+  {
+    "updated": "2026-11-15T08:41+02:00",
+    "window": "Nov 8 to Nov 15, 2026",
+    "headline": "Antigravity CLI 1.5.9 and Claude Code 2.1.325 close security gaps; unattended runs now need explicit trust settings."
+  },
+  {
+    "updated": "2026-11-15T23:41+02:00",
+    "window": "Nov 8 to Nov 15, 2026",
+    "headline": "Antigravity CLI 1.5.9 and Claude Code 2.1.325 close security gaps; unattended runs now need explicit trust settings."
+  },
+  {
+    "updated": "2026-11-16T08:41+02:00",
+    "window": "Nov 9 to Nov 16, 2026",
+    "headline": "Antigravity CLI 1.5.9 and Claude Code 2.1.325 close security gaps; unattended runs now need explicit trust settings."
+  },
+  {
+    "updated": "2026-11-16T23:41+02:00",
+    "window": "Nov 9 to Nov 16, 2026",
+    "headline": "Antigravity CLI 1.5.9 and Claude Code 2.1.325 close security gaps; unattended runs now need explicit trust settings."
+  },
+  {
+    "updated": "2026-11-17T08:41+02:00",
+    "window": "Nov 10 to Nov 17, 2026",
+    "headline": "Claude Code 2.1.326 and Antigravity CLI 1.5.10 change sandbox and approval defaults, so unattended jobs may need settings."
+  },
+  {
+    "updated": "2026-11-17T23:41+02:00",
+    "window": "Nov 10 to Nov 17, 2026",
+    "headline": "Claude Code 2.1.326 and Antigravity CLI 1.5.10 change sandbox and approval defaults, so unattended jobs may need settings."
+  },
+  {
+    "updated": "2026-11-18T08:41+02:00",
+    "window": "Nov 11 to Nov 18, 2026",
+    "headline": "Claude Code 2.1.327 changes auto-mode allow rules and shell startup timing, and Codex 0.170.0 adds realtime WebRTC voice."
+  },
+  {
+    "updated": "2026-11-18T23:41+02:00",
+    "window": "Nov 11 to Nov 18, 2026",
+    "headline": "Claude Code 2.1.327 changes auto-mode allow rules and shell startup timing, and Codex 0.170.0 adds realtime WebRTC voice."
+  },
+  {
+    "updated": "2026-11-19T08:41+02:00",
+    "window": "Nov 12 to Nov 19, 2026",
+    "headline": "Claude Code 2.1.327 changes auto-mode allow rules and shell startup timing, and Codex 0.170.0 adds realtime WebRTC voice."
+  },
+  {
+    "updated": "2026-11-19T23:41+02:00",
+    "window": "Nov 12 to Nov 19, 2026",
+    "headline": "Claude Code 2.1.328 fixes two security issues, and Antigravity CLI 1.5.12 adds Gemini 4 Neon and split view."
+  },
+  {
+    "updated": "2026-11-20T08:42+02:00",
+    "window": "Nov 13 to Nov 20, 2026",
+    "headline": "Claude Code 2.1.329 changes scheduled tasks and Code Mode hooks, and Codex 0.171.0 makes GPT-6.2 Sol the default model."
+  },
+  {
+    "updated": "2026-11-20T23:41+02:00",
+    "window": "Nov 13 to Nov 20, 2026",
+    "headline": "Claude Code 2.1.329 changes scheduled tasks and Code Mode hooks, and Codex 0.171.0 makes GPT-6.2 Sol the default model."
+  },
+  {
+    "updated": "2026-11-21T08:41+02:00",
+    "window": "Nov 14 to Nov 21, 2026",
+    "headline": "Claude Code 2.1.329 resets saved scheduled tasks, and Codex 0.171.0 makes GPT-6.2 Sol the default model."
+  },
+  {
+    "updated": "2026-11-21T23:41+02:00",
+    "window": "Nov 14 to Nov 21, 2026",
+    "headline": "Antigravity CLI 1.5.14 fixes a Windows credential leak, and Claude Code 2.1.330 adds the easel chart mod."
+  },
+  {
+    "updated": "2026-11-22T08:41+02:00",
+    "window": "Nov 15 to Nov 22, 2026",
+    "headline": "Antigravity CLI 1.5.14 fixes a Windows credential leak, and Claude Code 2.1.330 adds the easel chart mod."
+  },
+  {
+    "updated": "2026-11-22T23:41+02:00",
+    "window": "Nov 15 to Nov 22, 2026",
+    "headline": "Antigravity CLI 1.5.14 fixes a Windows credential leak, and Claude Code 2.1.330 adds the easel chart mod."
+  },
+  {
+    "updated": "2026-11-23T08:41+02:00",
+    "window": "Nov 16 to Nov 23, 2026",
+    "headline": "Antigravity CLI 1.5.14 fixes a Windows credential leak, and Claude Code 2.1.330 adds the easel chart mod."
+  },
+  {
+    "updated": "2026-11-23T23:41+02:00",
+    "window": "Nov 16 to Nov 23, 2026",
+    "headline": "Claude Code 2.1.331 turns on marketplace auto-update from November 30, and Antigravity CLI 1.5.15 lowers the default Orchestrator effort."
+  },
+  {
+    "updated": "2026-11-24T08:41+02:00",
+    "window": "Nov 17 to Nov 24, 2026",
+    "headline": "Claude Code marketplace auto-update starts November 30, while Antigravity CLI 1.5.16 and Codex 0.172.0 add resume and MCP startup changes."
+  },
+  {
+    "updated": "2026-11-24T23:41+02:00",
+    "window": "Nov 17 to Nov 24, 2026",
+    "headline": "Claude Code marketplace auto-update starts November 30, while Antigravity CLI 1.5.16 and Codex 0.172.0 add resume and MCP startup changes."
+  },
+  {
+    "updated": "2026-11-25T08:41+02:00",
+    "window": "Nov 18 to Nov 25, 2026",
+    "headline": "Claude Code 2.1.332 starts some cloud sessions in auto mode, and marketplace auto-update begins November 30 unless you opt out."
+  },
+  {
+    "updated": "2026-11-25T23:41+02:00",
+    "window": "Nov 18 to Nov 25, 2026",
+    "headline": "Antigravity CLI 1.5.17 closes a sensitive-file approval bypass, and marketplace auto-update starts November 30 unless you opt out."
+  },
+  {
+    "updated": "2026-11-26T08:41+02:00",
+    "window": "Nov 19 to Nov 26, 2026",
+    "headline": "Security fixes led the week, and new defaults in Codex, Kilo Code and Claude Code changed what runs out of the box."
+  },
+  {
+    "updated": "2026-11-26T23:41+02:00",
+    "window": "Nov 19 to Nov 26, 2026",
+    "headline": "Security fixes led the week, and new defaults in Codex, Kilo Code and Claude Code changed what runs out of the box."
+  },
+  {
+    "updated": "2026-11-27T08:40+02:00",
+    "window": "Nov 20 to Nov 27, 2026",
+    "headline": "Security fixes and new defaults led the week, and auto mode now asks less in Antigravity CLI and Claude Code."
+  },
+  {
+    "updated": "2026-11-27T23:41+02:00",
+    "window": "Nov 20 to Nov 27, 2026",
+    "headline": "Security fixes and new defaults led the week, and auto mode now asks less in Antigravity CLI and Claude Code."
+  },
+  {
+    "updated": "2026-11-28T08:41+02:00",
+    "window": "Nov 21 to Nov 28, 2026",
+    "headline": "Security fixes and new defaults led the week, and auto mode now asks less in Antigravity CLI and Claude Code."
+  },
+  {
+    "updated": "2026-11-28T23:41+02:00",
+    "window": "Nov 21 to Nov 28, 2026",
+    "headline": "Security fixes and new defaults led the week, and Antigravity CLI 1.5.19 added conversation cleanup and a transcript mode."
+  },
+  {
+    "updated": "2026-11-29T08:41+02:00",
+    "window": "Nov 22 to Nov 29, 2026",
+    "headline": "Antigravity CLI 1.5.20 adds conversation compaction, and Claude Code's marketplace auto-update starts tomorrow, November 30."
+  },
+  {
+    "updated": "2026-11-29T23:41+02:00",
+    "window": "Nov 22 to Nov 29, 2026",
+    "headline": "Antigravity CLI 1.5.20 adds conversation compaction, and Claude Code's marketplace auto-update starts tomorrow, November 30."
+  },
+  {
+    "updated": "2026-11-30T08:41+02:00",
+    "window": "Nov 23 to Nov 30, 2026",
+    "headline": "Claude Code's managed marketplace auto-update starts today, November 30, and Antigravity CLI 1.5.20 added conversation compaction."
+  },
+  {
+    "updated": "2026-11-30T23:41+02:00",
+    "window": "Nov 23 to Nov 30, 2026",
+    "headline": "Claude Code's managed marketplace auto-update starts today, November 30, and Antigravity CLI 1.5.20 added conversation compaction."
+  },
+  {
+    "updated": "2026-12-01T08:41+02:00",
+    "window": "Nov 24 to Dec 1, 2026",
+    "headline": "Claude Code 2.1.333 can break scripts with two changes; Antigravity CLI 1.5.17 closed a sensitive-file approval bypass."
+  },
+  {
+    "updated": "2026-12-01T23:41+02:00",
+    "window": "Nov 24 to Dec 1, 2026",
+    "headline": "Claude Code 2.1.333 can break scripts with two changes; Antigravity CLI 1.5.17 closed a sensitive-file approval bypass."
+  },
+  {
+    "updated": "2026-12-02T08:42+02:00",
+    "window": "Nov 25 to Dec 2, 2026",
+    "headline": "Hooks gained power in three tools this week, while Claude Code 2.1.333 can break scripts with two changes."
+  },
+  {
+    "updated": "2026-12-02T23:41+02:00",
+    "window": "Nov 25 to Dec 2, 2026",
+    "headline": "Hooks gained power in three tools this week, while Claude Code 2.1.333 can break scripts with two changes."
+  },
+  {
+    "updated": "2026-12-03T08:41+02:00",
+    "window": "Nov 26 to Dec 3, 2026",
+    "headline": "Hooks gained power in three tools this week, and Claude Code 2.1.333 can still break launch scripts."
+  },
+  {
+    "updated": "2026-12-03T23:41+02:00",
+    "window": "Nov 26 to Dec 3, 2026",
+    "headline": "Claude Code 2.1.336 lets organizations apply hooks, and plugin validators now check more in two tools."
+  },
+  {
+    "updated": "2026-12-04T08:40+02:00",
+    "window": "Nov 27 to Dec 4, 2026",
+    "headline": "Hooks now gate or rewrite tool calls in three tools, and Claude Code 2.1.336 lets organizations apply them."
+  },
+  {
+    "updated": "2026-12-04T23:40+02:00",
+    "window": "Nov 27 to Dec 4, 2026",
+    "headline": "Claude Code 2.1.337 makes failed auto-mode checks exit 1 in scripts, and Antigravity CLI 1.5.24 fixes permission bypasses."
+  },
+  {
+    "updated": "2026-12-05T08:40+02:00",
+    "window": "Nov 28 to Dec 5, 2026",
+    "headline": "Hooks now decide what tools may do in three tools, and Antigravity CLI 1.5.25 makes broken hooks fail open."
+  },
+  {
+    "updated": "2026-12-05T23:40+02:00",
+    "window": "Nov 28 to Dec 5, 2026",
+    "headline": "Hooks now decide what tools may do in three tools, and Antigravity CLI 1.5.25 makes broken hooks fail open."
+  },
+  {
+    "updated": "2026-12-06T08:40+02:00",
+    "window": "Nov 29 to Dec 6, 2026",
+    "headline": "Hooks gained more control in three tools, and each tool handles a failed check differently."
+  },
+  {
+    "updated": "2026-12-06T23:40+02:00",
+    "window": "Nov 29 to Dec 6, 2026",
+    "headline": "Hooks gained more control in three tools, and each tool handles a failed check differently."
+  },
+  {
+    "updated": "2026-12-07T08:40+02:00",
+    "window": "Nov 30 to Dec 7, 2026",
+    "headline": "Hooks gained more control in three tools, and each tool handles a failed check differently."
+  },
+  {
+    "updated": "2026-12-07T23:40+02:00",
+    "window": "Nov 30 to Dec 7, 2026",
+    "headline": "Hooks gained more control in three tools, and each tool handles a failed check differently."
+  },
+  {
+    "updated": "2026-12-08T08:40+02:00",
+    "window": "Dec 1 to Dec 8, 2026",
+    "headline": "Defaults and failure handling changed across tools, and Claude Code 2.1.339 and Antigravity 1.5.26 add more of both."
+  },
+  {
+    "updated": "2026-12-08T23:40+02:00",
+    "window": "Dec 1 to Dec 8, 2026",
+    "headline": "Defaults and failure handling changed across tools, and Claude Code 2.1.339 and Antigravity 1.5.26 add more of both."
+  },
+  {
+    "updated": "2026-12-09T08:40+02:00",
+    "window": "Dec 2 to Dec 9, 2026",
+    "headline": "Claude Code 2.1.340 sets a Dec 17 settings deadline, and Codex CLI 0.175.0 removes its cloud commands."
+  },
+  {
+    "updated": "2026-12-09T23:40+02:00",
+    "window": "Dec 2 to Dec 9, 2026",
+    "headline": "Claude Code 2.1.341 changes sandbox login access and stops claude -p on account switches, after 2.1.340 set a Dec 17 settings deadline."
+  },
+  {
+    "updated": "2026-12-10T08:40+02:00",
+    "window": "Dec 3 to Dec 10, 2026",
+    "headline": "Claude Code 2.1.341 changes sandbox login access and stops claude -p on account switches, after 2.1.340 set a Dec 17 settings deadline."
+  },
+  {
+    "updated": "2026-12-10T23:40+02:00",
+    "window": "Dec 3 to Dec 10, 2026",
+    "headline": "Codex CLI 0.176.0 makes manual approval review the default, and Antigravity CLI 1.5.28 removes `/codesearch`."
+  }
 ]

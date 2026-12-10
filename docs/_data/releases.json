@@ -1,682 +1,692 @@
 [
- {
-  "tool": "claude-code",
-  "tag": "v2.1.287",
-  "date": "2026-10-01"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.160.0",
-  "date": "2026-10-01"
- },
- {
-  "tool": "kilo-code",
-  "tag": "v7.8.3",
-  "date": "2026-10-01"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.2.15",
-  "date": "2026-10-02"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.288",
-  "date": "2026-10-02"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.2.16",
-  "date": "2026-10-03"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.289",
-  "date": "2026-10-04"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.2.17",
-  "date": "2026-10-05"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.290",
-  "date": "2026-10-06"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.160.1",
-  "date": "2026-10-05"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.3.0",
-  "date": "2026-10-06"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.291",
-  "date": "2026-10-06"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.292",
-  "date": "2026-10-06"
- },
- {
-  "tool": "opencode",
-  "tag": "v1.18.35",
-  "date": "2026-10-06"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.3.1",
-  "date": "2026-10-07"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.293",
-  "date": "2026-10-07"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.161.0",
-  "date": "2026-10-07"
- },
- {
-  "tool": "kilo-code",
-  "tag": "v7.8.8",
-  "date": "2026-10-07"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.3.2",
-  "date": "2026-10-09"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.294",
-  "date": "2026-10-08"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.295",
-  "date": "2026-10-08"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.162.0",
-  "date": "2026-10-08"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.296",
-  "date": "2026-10-09"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.162.1",
-  "date": "2026-10-09"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.3.3",
-  "date": "2026-10-10"
- },
- {
-  "tool": "opencode",
-  "tag": "v1.19.0",
-  "date": "2026-10-11"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.3.4",
-  "date": "2026-10-13"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.299",
-  "date": "2026-10-14"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.300",
-  "date": "2026-10-14"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.301",
-  "date": "2026-10-15"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.302",
-  "date": "2026-10-16"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.303",
-  "date": "2026-10-19"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.304",
-  "date": "2026-10-20"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.305",
-  "date": "2026-10-20"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.306",
-  "date": "2026-10-21"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.307",
-  "date": "2026-10-22"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.308",
-  "date": "2026-10-22"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.3.5",
-  "date": "2026-10-14"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.3.6",
-  "date": "2026-10-15"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.4.0",
-  "date": "2026-10-16"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.4.1",
-  "date": "2026-10-17"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.4.2",
-  "date": "2026-10-18"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.4.3",
-  "date": "2026-10-20"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.4.4",
-  "date": "2026-10-21"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.163.0",
-  "date": "2026-10-16"
- },
- {
-  "tool": "kilo-code",
-  "tag": "v7.8.12",
-  "date": "2026-10-15"
- },
- {
-  "tool": "kilo-code",
-  "tag": "v7.8.15",
-  "date": "2026-10-20"
- },
- {
-  "tool": "opencode",
-  "tag": "v1.19.1",
-  "date": "2026-10-15"
- },
- {
-  "tool": "opencode",
-  "tag": "v1.19.2",
-  "date": "2026-10-16"
- },
- {
-  "tool": "opencode",
-  "tag": "v1.19.3",
-  "date": "2026-10-16"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.4.5",
-  "date": "2026-10-22"
- },
- {
-  "tool": "opencode",
-  "tag": "v1.19.4",
-  "date": "2026-10-22"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.309",
-  "date": "2026-10-23"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.4.6",
-  "date": "2026-10-23"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.164.0",
-  "date": "2026-10-23"
- },
- {
-  "tool": "kilo-code",
-  "tag": "v7.8.17",
-  "date": "2026-10-23"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.310",
-  "date": "2026-10-24"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.4.7",
-  "date": "2026-10-24"
- },
- {
-  "tool": "kilo-code",
-  "tag": "v7.8.18",
-  "date": "2026-10-26"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.311",
-  "date": "2026-10-27"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.4.8",
-  "date": "2026-10-27"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.312",
-  "date": "2026-10-27"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.165.0",
-  "date": "2026-10-27"
- },
- {
-  "tool": "opencode",
-  "tag": "v1.19.5",
-  "date": "2026-10-28"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.4.9",
-  "date": "2026-10-28"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.4.10",
-  "date": "2026-10-29"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.314",
-  "date": "2026-10-30"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.4.11",
-  "date": "2026-10-30"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.166.0",
-  "date": "2026-10-29"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.4.12",
-  "date": "2026-10-30"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.316",
-  "date": "2026-10-31"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.317",
-  "date": "2026-11-03"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.318",
-  "date": "2026-11-04"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.0",
-  "date": "2026-11-04"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.1",
-  "date": "2026-11-05"
- },
- {
-  "tool": "kilo-code",
-  "tag": "v7.8.27",
-  "date": "2026-11-05"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.2",
-  "date": "2026-11-06"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.167.0",
-  "date": "2026-11-06"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.319",
-  "date": "2026-11-06"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.3",
-  "date": "2026-11-07"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.321",
-  "date": "2026-11-09"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.322",
-  "date": "2026-11-10"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.4",
-  "date": "2026-11-10"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.5",
-  "date": "2026-11-10"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.167.1",
-  "date": "2026-11-10"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.6",
-  "date": "2026-11-11"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.167.2",
-  "date": "2026-11-11"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.7",
-  "date": "2026-11-12"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.168.0",
-  "date": "2026-11-12"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.323",
-  "date": "2026-11-12"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.8",
-  "date": "2026-11-13"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.325",
-  "date": "2026-11-13"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.169.0",
-  "date": "2026-11-13"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.9",
-  "date": "2026-11-14"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.326",
-  "date": "2026-11-17"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.10",
-  "date": "2026-11-17"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.327",
-  "date": "2026-11-18"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.170.0",
-  "date": "2026-11-18"
- },
- {
-  "tool": "opencode",
-  "tag": "v1.19.6",
-  "date": "2026-11-17"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.11",
-  "date": "2026-11-18"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.328",
-  "date": "2026-11-19"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.12",
-  "date": "2026-11-19"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.329",
-  "date": "2026-11-20"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.13",
-  "date": "2026-11-19"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.171.0",
-  "date": "2026-11-20"
- },
- {
-  "tool": "kilo-code",
-  "tag": "v7.8.32",
-  "date": "2026-11-20"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.330",
-  "date": "2026-11-21"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.14",
-  "date": "2026-11-21"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.331",
-  "date": "2026-11-23"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.15",
-  "date": "2026-11-23"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.16",
-  "date": "2026-11-24"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.172.0",
-  "date": "2026-11-24"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.332",
-  "date": "2026-11-25"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.17",
-  "date": "2026-11-25"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.18",
-  "date": "2026-11-26"
- },
- {
-  "tool": "kilo-code",
-  "tag": "v7.8.40",
-  "date": "2026-11-27"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.19",
-  "date": "2026-11-28"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.20",
-  "date": "2026-11-29"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.333",
-  "date": "2026-11-30"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.21",
-  "date": "2026-12-01"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.334",
-  "date": "2026-12-02"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.173.0",
-  "date": "2026-12-02"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.22",
-  "date": "2026-12-02"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.335",
-  "date": "2026-12-03"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.336",
-  "date": "2026-12-03"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.23",
-  "date": "2026-12-03"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.337",
-  "date": "2026-12-04"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.24",
-  "date": "2026-12-04"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.174.0",
-  "date": "2026-12-04"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.25",
-  "date": "2026-12-05"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.339",
-  "date": "2026-12-07"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.26",
-  "date": "2026-12-08"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.340",
-  "date": "2026-12-08"
- },
- {
-  "tool": "antigravity-cli",
-  "tag": "1.5.27",
-  "date": "2026-12-09"
- },
- {
-  "tool": "codex",
-  "tag": "rust-v0.175.0",
-  "date": "2026-12-09"
- },
- {
-  "tool": "claude-code",
-  "tag": "v2.1.341",
-  "date": "2026-12-09"
- }
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.287",
+    "date": "2026-10-01"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.160.0",
+    "date": "2026-10-01"
+  },
+  {
+    "tool": "kilo-code",
+    "tag": "v7.8.3",
+    "date": "2026-10-01"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.2.15",
+    "date": "2026-10-02"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.288",
+    "date": "2026-10-02"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.2.16",
+    "date": "2026-10-03"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.289",
+    "date": "2026-10-04"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.2.17",
+    "date": "2026-10-05"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.290",
+    "date": "2026-10-06"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.160.1",
+    "date": "2026-10-05"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.3.0",
+    "date": "2026-10-06"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.291",
+    "date": "2026-10-06"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.292",
+    "date": "2026-10-06"
+  },
+  {
+    "tool": "opencode",
+    "tag": "v1.18.35",
+    "date": "2026-10-06"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.3.1",
+    "date": "2026-10-07"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.293",
+    "date": "2026-10-07"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.161.0",
+    "date": "2026-10-07"
+  },
+  {
+    "tool": "kilo-code",
+    "tag": "v7.8.8",
+    "date": "2026-10-07"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.3.2",
+    "date": "2026-10-09"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.294",
+    "date": "2026-10-08"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.295",
+    "date": "2026-10-08"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.162.0",
+    "date": "2026-10-08"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.296",
+    "date": "2026-10-09"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.162.1",
+    "date": "2026-10-09"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.3.3",
+    "date": "2026-10-10"
+  },
+  {
+    "tool": "opencode",
+    "tag": "v1.19.0",
+    "date": "2026-10-11"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.3.4",
+    "date": "2026-10-13"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.299",
+    "date": "2026-10-14"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.300",
+    "date": "2026-10-14"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.301",
+    "date": "2026-10-15"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.302",
+    "date": "2026-10-16"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.303",
+    "date": "2026-10-19"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.304",
+    "date": "2026-10-20"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.305",
+    "date": "2026-10-20"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.306",
+    "date": "2026-10-21"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.307",
+    "date": "2026-10-22"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.308",
+    "date": "2026-10-22"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.3.5",
+    "date": "2026-10-14"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.3.6",
+    "date": "2026-10-15"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.4.0",
+    "date": "2026-10-16"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.4.1",
+    "date": "2026-10-17"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.4.2",
+    "date": "2026-10-18"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.4.3",
+    "date": "2026-10-20"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.4.4",
+    "date": "2026-10-21"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.163.0",
+    "date": "2026-10-16"
+  },
+  {
+    "tool": "kilo-code",
+    "tag": "v7.8.12",
+    "date": "2026-10-15"
+  },
+  {
+    "tool": "kilo-code",
+    "tag": "v7.8.15",
+    "date": "2026-10-20"
+  },
+  {
+    "tool": "opencode",
+    "tag": "v1.19.1",
+    "date": "2026-10-15"
+  },
+  {
+    "tool": "opencode",
+    "tag": "v1.19.2",
+    "date": "2026-10-16"
+  },
+  {
+    "tool": "opencode",
+    "tag": "v1.19.3",
+    "date": "2026-10-16"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.4.5",
+    "date": "2026-10-22"
+  },
+  {
+    "tool": "opencode",
+    "tag": "v1.19.4",
+    "date": "2026-10-22"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.309",
+    "date": "2026-10-23"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.4.6",
+    "date": "2026-10-23"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.164.0",
+    "date": "2026-10-23"
+  },
+  {
+    "tool": "kilo-code",
+    "tag": "v7.8.17",
+    "date": "2026-10-23"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.310",
+    "date": "2026-10-24"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.4.7",
+    "date": "2026-10-24"
+  },
+  {
+    "tool": "kilo-code",
+    "tag": "v7.8.18",
+    "date": "2026-10-26"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.311",
+    "date": "2026-10-27"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.4.8",
+    "date": "2026-10-27"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.312",
+    "date": "2026-10-27"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.165.0",
+    "date": "2026-10-27"
+  },
+  {
+    "tool": "opencode",
+    "tag": "v1.19.5",
+    "date": "2026-10-28"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.4.9",
+    "date": "2026-10-28"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.4.10",
+    "date": "2026-10-29"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.314",
+    "date": "2026-10-30"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.4.11",
+    "date": "2026-10-30"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.166.0",
+    "date": "2026-10-29"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.4.12",
+    "date": "2026-10-30"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.316",
+    "date": "2026-10-31"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.317",
+    "date": "2026-11-03"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.318",
+    "date": "2026-11-04"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.0",
+    "date": "2026-11-04"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.1",
+    "date": "2026-11-05"
+  },
+  {
+    "tool": "kilo-code",
+    "tag": "v7.8.27",
+    "date": "2026-11-05"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.2",
+    "date": "2026-11-06"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.167.0",
+    "date": "2026-11-06"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.319",
+    "date": "2026-11-06"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.3",
+    "date": "2026-11-07"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.321",
+    "date": "2026-11-09"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.322",
+    "date": "2026-11-10"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.4",
+    "date": "2026-11-10"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.5",
+    "date": "2026-11-10"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.167.1",
+    "date": "2026-11-10"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.6",
+    "date": "2026-11-11"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.167.2",
+    "date": "2026-11-11"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.7",
+    "date": "2026-11-12"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.168.0",
+    "date": "2026-11-12"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.323",
+    "date": "2026-11-12"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.8",
+    "date": "2026-11-13"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.325",
+    "date": "2026-11-13"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.169.0",
+    "date": "2026-11-13"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.9",
+    "date": "2026-11-14"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.326",
+    "date": "2026-11-17"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.10",
+    "date": "2026-11-17"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.327",
+    "date": "2026-11-18"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.170.0",
+    "date": "2026-11-18"
+  },
+  {
+    "tool": "opencode",
+    "tag": "v1.19.6",
+    "date": "2026-11-17"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.11",
+    "date": "2026-11-18"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.328",
+    "date": "2026-11-19"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.12",
+    "date": "2026-11-19"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.329",
+    "date": "2026-11-20"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.13",
+    "date": "2026-11-19"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.171.0",
+    "date": "2026-11-20"
+  },
+  {
+    "tool": "kilo-code",
+    "tag": "v7.8.32",
+    "date": "2026-11-20"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.330",
+    "date": "2026-11-21"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.14",
+    "date": "2026-11-21"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.331",
+    "date": "2026-11-23"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.15",
+    "date": "2026-11-23"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.16",
+    "date": "2026-11-24"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.172.0",
+    "date": "2026-11-24"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.332",
+    "date": "2026-11-25"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.17",
+    "date": "2026-11-25"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.18",
+    "date": "2026-11-26"
+  },
+  {
+    "tool": "kilo-code",
+    "tag": "v7.8.40",
+    "date": "2026-11-27"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.19",
+    "date": "2026-11-28"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.20",
+    "date": "2026-11-29"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.333",
+    "date": "2026-11-30"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.21",
+    "date": "2026-12-01"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.334",
+    "date": "2026-12-02"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.173.0",
+    "date": "2026-12-02"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.22",
+    "date": "2026-12-02"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.335",
+    "date": "2026-12-03"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.336",
+    "date": "2026-12-03"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.23",
+    "date": "2026-12-03"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.337",
+    "date": "2026-12-04"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.24",
+    "date": "2026-12-04"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.174.0",
+    "date": "2026-12-04"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.25",
+    "date": "2026-12-05"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.339",
+    "date": "2026-12-07"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.26",
+    "date": "2026-12-08"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.340",
+    "date": "2026-12-08"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.27",
+    "date": "2026-12-09"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.175.0",
+    "date": "2026-12-09"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.341",
+    "date": "2026-12-09"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.28",
+    "date": "2026-12-10"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.176.0",
+    "date": "2026-12-10"
+  }
 ]

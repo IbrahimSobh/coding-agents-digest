@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T23:40+02:00",
- "updated_label": "Dec 9, 23:40",
- "window": "Dec 2 to Dec 9, 2026",
+ "updated": "2026-12-10T08:40+02:00",
+ "updated_label": "Dec 10, 08:40",
+ "window": "Dec 3 to Dec 10, 2026",
  "headline": "Claude Code 2.1.341 changes sandbox login access and stops claude -p on account switches, after 2.1.340 set a Dec 17 settings deadline.",
  "themes": [
   {

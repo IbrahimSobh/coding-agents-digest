@@ -708,5 +708,15 @@
     "tool": "codex",
     "tag": "rust-v0.177.1",
     "date": "2026-12-11"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.346",
+    "date": "2026-12-11"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.29",
+    "date": "2026-12-11"
   }
 ]

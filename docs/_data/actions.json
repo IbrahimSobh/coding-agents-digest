@@ -1012,5 +1012,83 @@
     "flagged": "2026-12-11",
     "category": "breaks-automation",
     "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.346-skill-exit-status",
+    "tool": "claude-code",
+    "version": "2.1.346",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+    "title": "`claude -p` exits 1 when a skill fails",
+    "affects": "scripts and CI jobs that run `claude -p` with a skill or custom command.",
+    "do": "fix the failing shell command in that skill, and make scripts handle exit status 1.",
+    "deadline": null,
+    "flagged": "2026-12-11",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.346-mcp-get-redacted",
+    "tool": "claude-code",
+    "version": "2.1.346",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+    "title": "`claude mcp get` hides secret headers",
+    "affects": "scripts that read `Authorization` tokens or other secrets from `claude mcp get`.",
+    "do": "read those secret values from your own config, since they now show as `[REDACTED]`.",
+    "deadline": null,
+    "flagged": "2026-12-11",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.346-sandbox-npm-install",
+    "tool": "claude-code",
+    "version": "2.1.346",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+    "title": "Sandbox keeps Claude Code read-only",
+    "affects": "projects that install Claude Code or the Agent SDK as a package.",
+    "do": "run `npm ci` or the package update outside the sandbox.",
+    "deadline": null,
+    "flagged": "2026-12-11",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.346-bwrap-path-order",
+    "tool": "claude-code",
+    "version": "2.1.346",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+    "title": "Linux sandbox uses system bwrap first",
+    "affects": "Linux users whose PATH has another `bwrap` or `socat` before the system one.",
+    "do": "set `sandbox.bwrapPath` and `sandbox.socatPath` to keep the binaries you use now.",
+    "deadline": null,
+    "flagged": "2026-12-11",
+    "category": "default-change",
+    "dismissed": false
+  },
+  {
+    "id": "antigravity-cli-1.5.29-json-schema-external",
+    "tool": "antigravity-cli",
+    "version": "1.5.29",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.29",
+    "title": "`--json-schema` blocks external refs",
+    "affects": "scripts that pass schemas with external `$ref` or `$schema` links to `--json-schema`.",
+    "do": "inline those schemas, or use internal `#/$defs/...` references.",
+    "deadline": null,
+    "flagged": "2026-12-11",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "antigravity-cli-1.5.29-symlink-deny-bypass",
+    "tool": "antigravity-cli",
+    "version": "1.5.29",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.29",
+    "title": "Deny rules hold against symlinks",
+    "affects": "users with deny or ask rules on files, which symlinks could bypass before this fix.",
+    "do": "update to 1.5.29.",
+    "deadline": null,
+    "flagged": "2026-12-11",
+    "category": "security",
+    "dismissed": false
   }
 ]

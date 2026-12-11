@@ -508,5 +508,10 @@
     "updated": "2026-12-10T23:40+02:00",
     "window": "Dec 3 to Dec 10, 2026",
     "headline": "Codex CLI 0.176.0 makes manual approval review the default, and Antigravity CLI 1.5.28 removes `/codesearch`."
+  },
+  {
+    "updated": "2026-12-11T08:30+02:00",
+    "window": "Dec 4 to Dec 11, 2026",
+    "headline": "Claude Code 2.1.345 moves login to `claude auth` and stops startup on bad sandbox settings; Codex CLI 0.177 adds Vim counts."
   }
 ]

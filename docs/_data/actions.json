@@ -973,5 +973,44 @@
     "flagged": "2026-12-10",
     "category": "breaks-automation",
     "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.345-login-command-moved",
+    "tool": "claude-code",
+    "version": "2.1.345",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+    "title": "`claude login` and `claude logout` moved to `auth`",
+    "affects": "scripts and CI jobs that run `claude login` or `claude logout`.",
+    "do": "Switch them to `claude auth login` and `claude auth logout`, since the old commands no longer start a session.",
+    "deadline": null,
+    "flagged": "2026-12-11",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.345-invalid-sandbox-settings",
+    "tool": "claude-code",
+    "version": "2.1.345",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+    "title": "Invalid managed sandbox settings are enforced",
+    "affects": "admins whose managed settings hold a sandbox value that is not valid.",
+    "do": "Run `claude doctor` and fix the values it lists, or startup can stop and commands can be restricted.",
+    "deadline": null,
+    "flagged": "2026-12-11",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.345-workforce-redirect-address",
+    "tool": "claude-code",
+    "version": "2.1.345",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+    "title": "Workforce Identity needs a redirect address",
+    "affects": "admins who sign people in with Workforce Identity.",
+    "do": "Register the redirect address that ends in `/gateway-sign-in/callback` with your identity provider before people update.",
+    "deadline": null,
+    "flagged": "2026-12-11",
+    "category": "breaks-automation",
+    "dismissed": false
   }
 ]

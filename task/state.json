@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-11T23:30+02:00",
-  "last_entry_file": "docs/digests/2026-12-11-2330.md",
+  "last_run": "2026-12-12T08:30+02:00",
+  "last_entry_file": "docs/digests/2026-12-12-0830.md",
   "last_snapshot": "2026-12-10",
   "timezone": "Africa/Cairo",
   "tools": {
@@ -13,7 +13,7 @@
       "last_release_date": "2026-12-11"
     },
     "codex": {
-      "last_tag": "rust-v0.177.1",
+      "last_tag": "rust-v0.177.3",
       "last_release_date": "2026-12-11"
     },
     "kilo-code": {

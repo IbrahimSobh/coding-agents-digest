@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-11T23:30+02:00",
-  "updated_label": "Dec 11, 23:30",
-  "window": "Dec 4 to Dec 11, 2026",
-  "headline": "Claude Code 2.1.345 moves login to `claude auth`; Antigravity CLI 1.5.29 and Claude Code 2.1.346 tighten permission and script checks.",
+  "updated": "2026-12-12T08:30+02:00",
+  "updated_label": "Dec 12, 08:30",
+  "window": "Dec 5 to Dec 12, 2026",
+  "headline": "Codex CLI 0.177.3 makes GPT-6.3 Astra the default model; the December 17 Claude Desktop settings deadline is the nearest.",
   "themes": [
     {
       "tag": "Sign-in",
@@ -23,5 +23,5 @@
       "so_what": "run `claude doctor` and check each settings file before December 17."
     }
   ],
-  "watch_next": "The December 17 date for the Claude Desktop settings is the nearest deadline. Next, look for follow-up fixes to the sign-in and sandbox changes in Claude Code 2.1.345 and Codex CLI 0.177."
+  "watch_next": "The December 17 date for the Claude Desktop settings is the nearest deadline. Next, check how the new Codex default model changes results in your runs, and look for follow-up fixes to the Claude Code 2.1.345 sandbox changes."
 }

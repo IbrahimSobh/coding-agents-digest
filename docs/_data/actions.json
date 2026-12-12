@@ -1090,5 +1090,18 @@
     "flagged": "2026-12-11",
     "category": "security",
     "dismissed": false
+  },
+  {
+    "id": "antigravity-cli-1.5.30-exact-command-allow",
+    "tool": "antigravity-cli",
+    "version": "1.5.30",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.30",
+    "title": "Prefix allow rules skip variable-setting commands",
+    "affects": "users with prefix allow rules for commands that set or export PATH, HOME, NODE_OPTIONS or similar variables.",
+    "do": "add the full command as an exact allow rule, or it will ask for approval again.",
+    "deadline": null,
+    "flagged": "2026-12-12",
+    "category": "default-change",
+    "dismissed": false
   }
 ]

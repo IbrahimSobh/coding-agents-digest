@@ -728,5 +728,10 @@
     "tool": "codex",
     "tag": "rust-v0.177.3",
     "date": "2026-12-11"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.30",
+    "date": "2026-12-12"
   }
 ]

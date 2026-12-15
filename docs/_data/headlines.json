@@ -553,5 +553,10 @@
     "updated": "2026-12-15T08:30+02:00",
     "window": "Dec 8 to Dec 15, 2026",
     "headline": "Codex CLI 0.177.3 makes GPT-6.3 Astra the default model; the December 17 Claude Desktop settings deadline is the nearest."
+  },
+  {
+    "updated": "2026-12-15T23:30+02:00",
+    "window": "Dec 8 to Dec 15, 2026",
+    "headline": "Claude Code 2.1.347 adds four breaking changes; the December 17 Claude Desktop settings deadline is the nearest."
   }
 ]

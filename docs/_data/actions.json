@@ -1103,5 +1103,70 @@
     "flagged": "2026-12-12",
     "category": "default-change",
     "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.347-config-dir-instructions",
+    "tool": "claude-code",
+    "version": "2.1.347",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+    "title": "CLAUDE_CONFIG_DIR stops loading ~/.claude instructions",
+    "affects": "anyone who sets `CLAUDE_CONFIG_DIR` and relies on `~/.claude/CLAUDE.md` or `~/.claude/rules`.",
+    "do": "add `@~/.claude/CLAUDE.md` to your `CLAUDE.md` and link your `rules` to `~/.claude/rules`.",
+    "deadline": null,
+    "flagged": "2026-12-15",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.347-tls-untrusted-certs",
+    "tool": "claude-code",
+    "version": "2.1.347",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+    "title": "TLS refuses certificates not marked as CAs",
+    "affects": "teams with internal or company certificates that are not marked as certificate authorities.",
+    "do": "reissue those certificates and remove the old copies.",
+    "deadline": null,
+    "flagged": "2026-12-15",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.347-xargs-allow-rules",
+    "tool": "claude-code",
+    "version": "2.1.347",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+    "title": "xargs no longer inherits Bash allow rules",
+    "affects": "scripts and `claude -p` jobs that run commands such as `rm` through `xargs`.",
+    "do": "give those scripts their own allow rule, or they will be refused in `claude -p`.",
+    "deadline": null,
+    "flagged": "2026-12-15",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.347-sdk-bash-permission",
+    "tool": "claude-code",
+    "version": "2.1.347",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+    "title": "Read-only Bash with shell syntax needs permission",
+    "affects": "Agent SDK apps and Claude Code GitHub Actions that run Bash commands containing `$` or brackets.",
+    "do": "grant the app's permission or add a `Bash` allow rule for those commands.",
+    "deadline": null,
+    "flagged": "2026-12-15",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "kilo-code-7.8.43-autocomplete-removed",
+    "tool": "kilo-code",
+    "version": "7.8.43",
+    "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.8.43",
+    "title": "Autocomplete removed",
+    "affects": "code that imports the SDK `fim` client or the `./autocomplete` and `./fim` exports.",
+    "do": "remove those imports before you update, since the notes say Mistral retires Codestral on December 31.",
+    "deadline": null,
+    "flagged": "2026-12-15",
+    "category": "removed",
+    "dismissed": false
   }
 ]

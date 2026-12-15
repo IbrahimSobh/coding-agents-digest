@@ -738,5 +738,25 @@
     "tool": "codex",
     "tag": "rust-v0.177.4",
     "date": "2026-12-12"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.347",
+    "date": "2026-12-14"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.348",
+    "date": "2026-12-15"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.31",
+    "date": "2026-12-15"
+  },
+  {
+    "tool": "kilo-code",
+    "tag": "v7.9.0",
+    "date": "2026-12-15"
   }
 ]

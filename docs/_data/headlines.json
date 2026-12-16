@@ -559,5 +559,14 @@
     "window": "Dec 8 to Dec 15, 2026",
     "headline": "Claude Code 2.1.347 adds four breaking changes; the December 17 Claude Desktop settings deadline is the nearest."
   },
-  {"updated": "2026-12-16T08:30+02:00", "window": "Dec 9 to Dec 16, 2026", "headline": "Approval rules tightened and Claude login moved to `claude auth`, the two biggest changes this week."}
+  {
+    "updated": "2026-12-16T08:30+02:00",
+    "window": "Dec 9 to Dec 16, 2026",
+    "headline": "Approval rules tightened and Claude login moved to `claude auth`, the two biggest changes this week."
+  },
+  {
+    "updated": "2026-12-16T23:30+02:00",
+    "window": "Dec 9 to Dec 16, 2026",
+    "headline": "Approval rules tightened, Claude login moved to `claude auth`, and Claude Code 2.1.349 narrows sandbox paths and raises the subagent limit."
+  }
 ]

@@ -758,5 +758,25 @@
     "tool": "kilo-code",
     "tag": "v7.9.0",
     "date": "2026-12-15"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.349",
+    "date": "2026-12-16"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.350",
+    "date": "2026-12-16"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.5.32",
+    "date": "2026-12-16"
+  },
+  {
+    "tool": "codex",
+    "tag": "rust-v0.178.0",
+    "date": "2026-12-15"
   }
 ]

@@ -1168,5 +1168,57 @@
     "flagged": "2026-12-15",
     "category": "removed",
     "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.349-sandbox-path-spaces",
+    "tool": "claude-code",
+    "version": "2.1.349",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+    "title": "Sandbox paths match only their exact name",
+    "affects": "Users whose sandbox `allowRead` or `allowWrite` paths end in a space (macOS, Linux and WSL).",
+    "do": "Remove the stray space from each path, since only the exact name is opened now.",
+    "deadline": null,
+    "flagged": "2026-12-16",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.349-design-commands-removed",
+    "tool": "claude-code",
+    "version": "2.1.349",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+    "title": "`/design-login`, `/design consent` and `/design revoke` are removed",
+    "affects": "Anyone who runs `/design-login`, `/design consent` or `/design revoke` in scripts or habits.",
+    "do": "Stop calling them; `/design-sync` now publishes only to Design System artifacts.",
+    "deadline": null,
+    "flagged": "2026-12-16",
+    "category": "removed",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.349-sandbox-startup-files",
+    "tool": "claude-code",
+    "version": "2.1.349",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+    "title": "Sandboxed shell startup files run in an empty folder",
+    "affects": "Sandboxed sessions on macOS and Linux that rely on aliases, functions or variables from shell startup files.",
+    "do": "Set the variables you need in `env` in your settings.",
+    "deadline": null,
+    "flagged": "2026-12-16",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.349-subagent-limit-default",
+    "tool": "claude-code",
+    "version": "2.1.349",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+    "title": "Subagent limit raised from 20 to 64",
+    "affects": "Sessions that run many subagents at once, which can use more usage.",
+    "do": "Set `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS=20` to keep the old limit.",
+    "deadline": null,
+    "flagged": "2026-12-16",
+    "category": "default-change",
+    "dismissed": false
   }
 ]

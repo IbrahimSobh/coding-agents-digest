@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-16T08:30+02:00",
-  "updated_label": "Dec 16, 08:30",
+  "updated": "2026-12-16T23:30+02:00",
+  "updated_label": "Dec 16, 23:30",
   "window": "Dec 9 to Dec 16, 2026",
-  "headline": "Approval rules tightened and Claude login moved to `claude auth`, the two biggest changes this week.",
+  "headline": "Approval rules tightened, Claude login moved to `claude auth`, and Claude Code 2.1.349 narrows sandbox paths and raises the subagent limit.",
   "themes": [
     {
       "tag": "Sign-in",
@@ -23,5 +23,5 @@
       "so_what": "run `claude doctor` and check how your scripts handle exit code 1 before you update."
     }
   ],
-  "watch_next": "Codex CLI rust-v0.178.0 appeared, but its notes and stable status could not be read, so the next run checks it again. Also watch the December 17 date for four Claude Desktop settings (Claude Code 2.1.340), and the Kilo Code autocomplete removal before Mistral retires Codestral on December 31."
+  "watch_next": "The Claude Desktop settings deadline is tomorrow, December 17 (Claude Code 2.1.340), so remove those four settings first. Also watch the Kilo Code autocomplete removal before Mistral retires Codestral on December 31."
 }

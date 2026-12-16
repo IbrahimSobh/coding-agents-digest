@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-15T23:30+02:00",
-  "updated_label": "Dec 15, 23:30",
-  "window": "Dec 8 to Dec 15, 2026",
-  "headline": "Claude Code 2.1.347 adds four breaking changes; the December 17 Claude Desktop settings deadline is the nearest.",
+  "updated": "2026-12-16T08:30+02:00",
+  "updated_label": "Dec 16, 08:30",
+  "window": "Dec 9 to Dec 16, 2026",
+  "headline": "Approval rules tightened and Claude login moved to `claude auth`, the two biggest changes this week.",
   "themes": [
     {
       "tag": "Sign-in",
       "title": "Sign-in moves to the shell",
-      "facts": "Antigravity CLI [1.5.28](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.28) adds `agy login` and `agy logout`, with exit codes for signed in and not signed in. Claude Code [2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) now points `claude login` and `claude logout` to `claude auth login` and `claude auth logout` instead of starting a session.",
-      "so_what": "CI jobs and setup scripts that sign in should switch to these commands before their next run."
+      "facts": "Antigravity CLI [1.5.28](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.28) adds `agy login` and `agy logout`, with exit codes for signed in and not signed in. Claude Code [2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) moves `claude login` and `claude logout` to `claude auth login` and `claude auth logout`, since the old commands no longer start a session.",
+      "so_what": "scripts and setup steps that sign in should switch to these commands before their next run."
     },
     {
       "tag": "Permissions",
       "title": "Approvals get stricter",
-      "facts": "Codex CLI [rust-v0.176.0](https://github.com/openai/codex/releases/tag/rust-v0.176.0) makes manual approval review the default, and Claude Code [2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) makes auto mode check sandboxed Bash like any other command. Antigravity CLI [1.5.29](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.29) closes symlink bypasses of deny and ask rules, [1.5.30](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.30) stops prefix allow rules from covering commands that set variables such as `PATH`, and Claude Code [2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) has auto mode check edits to hook scripts. Antigravity CLI [1.5.31](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31) also rejects overly broad saved grants.",
-      "so_what": "expect more approval prompts, and add allow rules for the commands and paths your runs need before you update."
+      "facts": "Codex CLI [rust-v0.176.0](https://github.com/openai/codex/releases/tag/rust-v0.176.0) makes manual approval review the default, and Antigravity CLI [1.5.29](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.29) closes symlink bypasses of deny and ask rules, [1.5.30](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.30) stops prefix allow rules from covering commands that set variables such as `PATH`, and [1.5.31](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31) rejects overly broad saved grants. Claude Code [2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) makes auto mode check sandboxed Bash like any other command, and [2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) stops `xargs` from inheriting Bash allow rules.",
+      "so_what": "expect more approval prompts, and add allow rules for the exact commands your runs need before you update."
     },
     {
       "tag": "Config",
       "title": "Bad config values now stop runs",
-      "facts": "Claude Code [2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) enforces invalid managed sandbox settings, which can restrict commands or stop startup. Claude Code [2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) makes four Claude Desktop settings stop working on December 17, 2026, and Antigravity CLI [1.5.26](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.26) removes the `request review` permission preset. Claude Code [2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) also stops loading `~/.claude` instructions when `CLAUDE_CONFIG_DIR` is set, and refuses certificates not marked as CAs.",
-      "so_what": "run `claude doctor`, check each settings file before December 17, and add `@~/.claude/CLAUDE.md` if you set `CLAUDE_CONFIG_DIR`."
+      "facts": "Claude Code [2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) enforces invalid managed sandbox settings, which can restrict commands or stop startup. [2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) makes `claude -p` exit 1 when a skill cannot build its prompt, and [2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) stops loading `~/.claude` instructions when `CLAUDE_CONFIG_DIR` is set. Antigravity CLI [1.5.29](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.29) makes `--json-schema` refuse external schema loads.",
+      "so_what": "run `claude doctor` and check how your scripts handle exit code 1 before you update."
     }
   ],
-  "watch_next": "The December 17 date for the Claude Desktop settings is the nearest deadline. Next, check Codex CLI 0.178.0, whose notes this run could not read, and the Kilo Code autocomplete removal before Mistral retires Codestral on December 31."
+  "watch_next": "Codex CLI rust-v0.178.0 appeared, but its notes and stable status could not be read, so the next run checks it again. Also watch the December 17 date for four Claude Desktop settings (Claude Code 2.1.340), and the Kilo Code autocomplete removal before Mistral retires Codestral on December 31."
 }

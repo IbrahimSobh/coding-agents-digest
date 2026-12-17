@@ -568,5 +568,10 @@
     "updated": "2026-12-16T23:30+02:00",
     "window": "Dec 9 to Dec 16, 2026",
     "headline": "Approval rules tightened, Claude login moved to `claude auth`, and Claude Code 2.1.349 narrows sandbox paths and raises the subagent limit."
+  },
+  {
+    "updated": "2026-12-17T05:18+02:00",
+    "window": "Dec 10 to Dec 17, 2026",
+    "headline": "Approval rules tightened, Claude login moved to `claude auth`, and sandboxes narrowed; Claude Code 2.1.351 adds only bug fixes."
   }
 ]

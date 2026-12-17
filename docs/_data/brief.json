@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-16T23:30+02:00",
-  "updated_label": "Dec 16, 23:30",
-  "window": "Dec 9 to Dec 16, 2026",
-  "headline": "Approval rules tightened, Claude login moved to `claude auth`, and Claude Code 2.1.349 narrows sandbox paths and raises the subagent limit.",
+  "updated": "2026-12-17T05:18+02:00",
+  "updated_label": "Dec 17, 05:18",
+  "window": "Dec 10 to Dec 17, 2026",
+  "headline": "Approval rules tightened, Claude login moved to `claude auth`, and sandboxes narrowed; Claude Code 2.1.351 adds only bug fixes.",
   "themes": [
     {
       "tag": "Sign-in",
@@ -17,11 +17,11 @@
       "so_what": "expect more approval prompts, and add allow rules for the exact commands your runs need before you update."
     },
     {
-      "tag": "Config",
-      "title": "Bad config values now stop runs",
-      "facts": "Claude Code [2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) enforces invalid managed sandbox settings, which can restrict commands or stop startup. [2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) makes `claude -p` exit 1 when a skill cannot build its prompt, and [2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) stops loading `~/.claude` instructions when `CLAUDE_CONFIG_DIR` is set. Antigravity CLI [1.5.29](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.29) makes `--json-schema` refuse external schema loads.",
-      "so_what": "run `claude doctor` and check how your scripts handle exit code 1 before you update."
+      "tag": "Sandbox",
+      "title": "Sandboxes and paths get tighter",
+      "facts": "Claude Code [2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) keeps its own program read-only inside the sandbox and uses your system's `bwrap` and `socat` first on Linux, and [2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) matches sandbox paths only by their exact name. Antigravity CLI [1.5.32](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.32) rejects workspace rule includes that leave the workspace.",
+      "so_what": "check your sandbox path lists and rule includes before the next scheduled run."
     }
   ],
-  "watch_next": "The Claude Desktop settings deadline is tomorrow, December 17 (Claude Code 2.1.340), so remove those four settings first. Also watch the Kilo Code autocomplete removal before Mistral retires Codestral on December 31."
+  "watch_next": "Watch the next stable Claude Code release after 2.1.351, and Kilo Code's autocomplete removal before Mistral retires Codestral on December 31."
 }

@@ -1220,5 +1220,44 @@
     "flagged": "2026-12-16",
     "category": "default-change",
     "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.352-proxy-paths-deadline",
+    "tool": "claude-code",
+    "version": "2.1.352",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+    "title": "Proxy rules must match `/v1/messages`",
+    "affects": "Paid subscriptions behind a proxy or custom CA, from January 5, 2027.",
+    "do": "Make your proxy rules match the `/v1/messages` path prefix.",
+    "deadline": "2027-01-05",
+    "flagged": "2026-12-17",
+    "category": "deadline",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.352-xaa-sign-in-removed",
+    "tool": "claude-code",
+    "version": "2.1.352",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+    "title": "Experimental XAA sign-in for MCP servers removed",
+    "affects": "Anyone whose MCP servers or scripts use `--xaa`, `oauth.xaa` or `xaaIdp`.",
+    "do": "Sign in to those MCP servers with normal OAuth in `/mcp`, and remove the XAA settings.",
+    "deadline": null,
+    "flagged": "2026-12-17",
+    "category": "removed",
+    "dismissed": false
+  },
+  {
+    "id": "antigravity-cli-1.6.0-subagents-non-interactive",
+    "tool": "antigravity-cli",
+    "version": "1.6.0",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.0",
+    "title": "Subagents no longer get prompt tools by default",
+    "affects": "Anyone whose subagents need to ask you questions or use `update_steps`.",
+    "do": "Configure the interactive prompt tools for such a subagent explicitly (verify the setting in the docs).",
+    "deadline": null,
+    "flagged": "2026-12-17",
+    "category": "default-change",
+    "dismissed": false
   }
 ]

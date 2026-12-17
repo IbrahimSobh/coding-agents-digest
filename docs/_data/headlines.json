@@ -578,5 +578,10 @@
     "updated": "2026-12-17T08:30+02:00",
     "window": "Dec 10 to Dec 17, 2026",
     "headline": "Approval rules tightened, Claude login moved to `claude auth`, and sandboxes narrowed; Claude Code 2.1.351 adds only bug fixes."
+  },
+  {
+    "updated": "2026-12-17T23:30+02:00",
+    "window": "Dec 10 to Dec 17, 2026",
+    "headline": "Auto mode changed in two tools, Antigravity CLI 1.6.0 adds Agent View, and Claude Code 2.1.352 sets a January 2027 proxy deadline."
   }
 ]

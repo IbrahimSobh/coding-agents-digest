@@ -783,5 +783,15 @@
     "tool": "claude-code",
     "tag": "v2.1.351",
     "date": "2026-12-17"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.352",
+    "date": "2026-12-17"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.6.0",
+    "date": "2026-12-17"
   }
 ]

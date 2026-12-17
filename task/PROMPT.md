@@ -96,16 +96,16 @@ Rules:
   repeats its notes.
 - Skip tags listed under `ignored_tags`.
 - Codex: stable tags are `rust-v0.x.y` without `-alpha`. Method A shows them.
-- Release dates are **Cairo dates**, like everything else on the site. Get each one with the script,
-  never by converting by hand: `sh task/cairo-date.sh <tool id> <tag>`
-  (e.g. `sh task/cairo-date.sh codex rust-v0.178.0` prints `2026-12-16`). It reads the exact UTC
-  time from the release page and converts it. Do not use `TZ=Africa/Cairo date` on its own: on a
-  machine without time-zone data it silently gives the UTC date, which is wrong when the UTC time
-  is 22:00 or later (21:00 or later during Egypt's summer time).
-  If the script cannot read the page, it can convert a time you read yourself:
-  `sh task/cairo-date.sh 2026-10-23T23:39:00Z` prints `2026-10-24`.
-  When `curl` cannot read the page (403), ask your web fetch tool for the exact `datetime` value
-  of the release time on the page, then convert it with the script.
+- Release dates are **Cairo dates**, like everything else on the site. Get each one in two steps,
+  never by converting by hand:
+  1. Read the release time with your web fetch tool (Method C) on the release page: ask it for
+     the exact `datetime` value of the release time, e.g. `2026-12-16T23:15:14Z`. A time the page
+     shows without a time zone, such as "16 Dec 23:15", is UTC.
+  2. Convert it with the script: `sh task/cairo-date.sh 2026-12-16T23:15:14Z` prints `2026-12-17`.
+  Do not use `TZ=Africa/Cairo date` on its own: on a machine without time-zone data it silently
+  gives the UTC date, which is wrong when the UTC time is 22:00 or later (21:00 or later during
+  Egypt's summer time). (Where `curl` can read the release page, `sh task/cairo-date.sh <tool id>
+  <tag>` does both steps at once; in the cloud session it gets a 403.)
   Only if no exact time can be read, use the date shown on the release page, and list that
   release in the run log as "date without exact time" so the owner can check it. That page often
   shows no year: use the current year, unless that puts the date in the future (then use last year).
@@ -233,10 +233,6 @@ an entry that does not exist, a release link in the brief that is not in `releas
 `releases.json` that no entry links). Fix it and run the check again. Never add a line to
 `task/known-gaps.txt`: that file is for the owner. Write the missing line in this run's entry instead.
 Do not commit while it reports a problem.
-Then check the dates: `sh task/cairo-date.sh --check`. It compares every release added to
-`docs/_data/releases.json` in this run with its release page and prints `dates ok`, or the date to
-fix (also fix the same date in `task/state.json`). Fix it and run the check again. If it only says a
-page could not be read, that is not a wrong date: go on and say so in the run log.
 ```
 git add docs/digests docs/_data docs/briefs task/state.json
 git commit -m "Check YYYY-MM-DD HH:MM: <tools with releases, or 'no new releases'>"

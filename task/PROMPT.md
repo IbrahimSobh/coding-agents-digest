@@ -32,10 +32,11 @@ Each run updates 4 things on the site:
 - If you have an `add_repo` tool, call it for owner `IbrahimSobh`, repo
   `coding-agents-digest`, with push access. Then clone as it says.
   Otherwise clone `https://github.com/IbrahimSobh/coding-agents-digest`. Work on branch `main`.
-- Get the run time in Cairo: `TZ=Africa/Cairo date '+%Y-%m-%d %H:%M %z'`.
+- Get the run time in Cairo: `sh task/cairo-date.sh --now` (prints e.g. `2026-12-17 08:30 +0200`).
+  Do not use `TZ=Africa/Cairo date` on its own: without time-zone data it silently prints UTC.
   All times in entries and in `state.json` are Cairo local time.
 - The last part of that output is Cairo's UTC offset: `+0300` in summer time, `+0200` in
-  winter time (Egypt switches on fixed dates; the command knows them). Every time you write
+  winter time (Egypt switches on fixed dates; the script knows them). Every time you write
   takes its offset from this output, never from an example or an older file. In the formats
   below, `+HH:MM` means that offset with a colon (`+03:00` or `+02:00`) and `+HHMM` means it
   without one (`+0300` or `+0200`).
@@ -171,7 +172,7 @@ The brief covers the **last 7 days** up to now. Read the entries in `docs/digest
  "watch_next": "<1 or 2 sentences: what to look for next>"
 }
 ```
-- `updated`: the run time, with the real offset from the `date` command in step 1.
+- `updated`: the run time, with the real offset from `sh task/cairo-date.sh --now` in step 1.
 - `window`: from 7 days ago to today, e.g. "Oct 15 to Oct 22, 2026".
 - `headline`: when writing it, consider the dates of the entries: give more weight to the newest
   ones, but keep the week's biggest change.
@@ -211,7 +212,7 @@ Otherwise skip this step.
 
 ### 5e. Update `task/state.json`
 - Always: set `last_run` to the run time (`YYYY-MM-DDTHH:MM+HH:MM`, with the real offset
-  from the `date` command) and `last_entry_file` to the new file.
+  from `sh task/cairo-date.sh --now`) and `last_entry_file` to the new file.
 - For every tool with new releases: set `last_tag` and `last_release_date`
   to the newest release you covered. Leave other tools as they were.
 - Do **not** edit `docs/index.html` or anything outside the files named here. The site lists entries automatically.
@@ -265,7 +266,7 @@ quiet: <true for a quiet entry, false for a news entry>
 summary: "<one sentence, max ~20 words>"
 ---
 ```
-- `date`: the run time with the real offset from the `date` command.
+- `date`: the run time with the real offset from `sh task/cairo-date.sh --now`.
 - `since`: the previous `last_run` from `state.json`, in the same readable form.
 - `summary`: news entry = the 2 or 3 biggest changes; quiet entry = `No updates.`
 

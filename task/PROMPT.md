@@ -74,6 +74,10 @@ For each tool, list the releases that match `tag_pattern` and are
   calling the source "not checked".
 - Start with Method A for every tool. Only tags newer than `last_tag` need Methods B, C and D.
 - A source counts as "could not read" only if **all** methods that apply to it failed.
+- **Retry once before giving up.** If Methods C and D both fail for a tool (for example a 403
+  from `github.com` release pages), wait 60 seconds (`sleep 60`), then try Method D once more.
+  Only if that retry also fails is the tool "not checked". Note the retry and its result in the
+  run log.
 
 Rules:
 - Skip alpha, beta, rc, nightly, and any release marked "Pre-release" (check the release

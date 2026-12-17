@@ -432,7 +432,7 @@
   {
     "tool": "codex",
     "tag": "rust-v0.167.2",
-    "date": "2026-11-11"
+    "date": "2026-11-12"
   },
   {
     "tool": "antigravity-cli",
@@ -447,7 +447,7 @@
   {
     "tool": "claude-code",
     "tag": "v2.1.323",
-    "date": "2026-11-12"
+    "date": "2026-11-13"
   },
   {
     "tool": "antigravity-cli",
@@ -592,7 +592,7 @@
   {
     "tool": "claude-code",
     "tag": "v2.1.333",
-    "date": "2026-11-30"
+    "date": "2026-12-01"
   },
   {
     "tool": "antigravity-cli",
@@ -662,7 +662,7 @@
   {
     "tool": "claude-code",
     "tag": "v2.1.340",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   {
     "tool": "antigravity-cli",
@@ -727,7 +727,7 @@
   {
     "tool": "codex",
     "tag": "rust-v0.177.3",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   {
     "tool": "antigravity-cli",
@@ -777,6 +777,6 @@
   {
     "tool": "codex",
     "tag": "rust-v0.178.0",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   }
 ]

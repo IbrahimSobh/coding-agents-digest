@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-17T23:30+02:00",
-  "updated_label": "Dec 17, 23:30",
-  "window": "Dec 10 to Dec 17, 2026",
-  "headline": "Auto mode changed in two tools, Antigravity CLI 1.6.0 adds Agent View, and Claude Code 2.1.352 sets a January 2027 proxy deadline.",
+  "updated": "2026-12-18T08:30+02:00",
+  "updated_label": "Dec 18, 08:30",
+  "window": "Dec 11 to Dec 18, 2026",
+  "headline": "Codex CLI 0.179.0 fixes a symlink sandbox gap, approval rules keep tightening, and defaults shifted in three tools this week.",
   "themes": [
     {
-      "tag": "Sign-in",
-      "title": "Sign-in moves to the shell",
-      "facts": "Antigravity CLI [1.5.28](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.28) adds `agy login` and `agy logout`, with exit codes for signed in and not signed in. Claude Code [2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) moves `claude login` and `claude logout` to `claude auth login` and `claude auth logout`, since the old commands no longer start a session. Claude Code [2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) removes the experimental XAA sign-in for MCP servers, which now use normal OAuth in `/mcp`.",
-      "so_what": "scripts and setup steps that sign in should switch to these commands before their next run."
-    },
-    {
       "tag": "Permissions",
-      "title": "Approvals get stricter",
-      "facts": "Codex CLI [rust-v0.176.0](https://github.com/openai/codex/releases/tag/rust-v0.176.0) makes manual approval review the default, and Antigravity CLI [1.5.29](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.29) closes symlink bypasses of deny and ask rules, [1.5.30](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.30) stops prefix allow rules from covering commands that set variables such as `PATH`, and [1.5.31](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31) rejects overly broad saved grants. Claude Code [2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) makes auto mode check sandboxed Bash like any other command, [2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) stops `xargs` from inheriting Bash allow rules, and [2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) blocks recursive deletes that auto mode flags, even when an ask rule covers them.",
-      "so_what": "expect more approval prompts, and add allow rules for the exact commands your runs need before you update."
+      "title": "Approval rules keep tightening",
+      "facts": "Claude Code [2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) makes auto mode check sandboxed Bash like any other command, [2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) stops `xargs` from inheriting Bash allow rules, and [2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) blocks recursive deletes that auto mode flags. Antigravity CLI [1.5.30](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.30) requires exact full-command allow rules for commands that set `PATH`, and [1.5.31](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31) rejects overly broad saved grants.",
+      "so_what": "add exact allow rules for the commands your scripts run before you update, or they will start asking for approval."
     },
     {
       "tag": "Sandbox",
-      "title": "Sandboxes and paths get tighter",
-      "facts": "Claude Code [2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) keeps its own program read-only inside the sandbox and uses your system's `bwrap` and `socat` first on Linux, and [2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) matches sandbox paths only by their exact name. Antigravity CLI [1.5.32](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.32) rejects workspace rule includes that leave the workspace.",
-      "so_what": "check your sandbox path lists and rule includes before the next scheduled run."
+      "title": "Sandboxes and paths get stricter",
+      "facts": "Claude Code [2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) keeps its own program read-only inside the sandbox and uses your system's `bwrap` and `socat` first on Linux, and [2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) matches sandbox paths only by their exact name. Antigravity CLI [1.5.32](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.32) rejects workspace rule includes that leave the workspace, and Codex CLI [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) keeps a read-only sandbox in force when a folder is reached through a symlink.",
+      "so_what": "check your sandbox path lists, `bwrap` settings and rule includes before the next scheduled run."
+    },
+    {
+      "tag": "Defaults",
+      "title": "Defaults shift under your runs",
+      "facts": "Codex CLI [rust-v0.177.3](https://github.com/openai/codex/releases/tag/rust-v0.177.3) makes GPT-6.3 Astra the default model. Antigravity CLI [1.5.31](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31) follows each model's default reasoning effort instead of always `medium`, and [1.6.0](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.0) stops giving subagents prompt tools by default. Claude Code [2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) raises the subagent limit from 20 to 64.",
+      "so_what": "pin the model, reasoning effort and subagent limit in your settings if results or costs must stay the same."
     }
   ],
-  "watch_next": "Watch Claude Code's proxy change on January 5, 2027, and Kilo Code's autocomplete removal before Mistral retires Codestral on December 31."
+  "watch_next": "Watch the Claude Code proxy change on January 5, 2027, and the Codestral retirement on December 31 that Kilo Code's autocomplete removal depends on."
 }

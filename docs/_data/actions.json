@@ -1259,5 +1259,18 @@
     "flagged": "2026-12-17",
     "category": "default-change",
     "dismissed": false
+  },
+  {
+    "id": "codex-0.179.0-symlink-sandbox-fix",
+    "tool": "codex",
+    "version": "0.179.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+    "title": "Read-only sandbox holds through symlinks",
+    "affects": "Anyone who runs Codex CLI with a read-only sandbox and reaches folders through symlinks.",
+    "do": "Update Codex CLI to rust-v0.179.0 or newer.",
+    "deadline": null,
+    "flagged": "2026-12-18",
+    "category": "security",
+    "dismissed": false
   }
 ]

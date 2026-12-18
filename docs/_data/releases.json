@@ -803,5 +803,20 @@
     "tool": "opencode",
     "tag": "v2.6.3",
     "date": "2026-12-17"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.353",
+    "date": "2026-12-18"
+  },
+  {
+    "tool": "kilo-code",
+    "tag": "v7.10.0",
+    "date": "2026-12-18"
+  },
+  {
+    "tool": "opencode",
+    "tag": "v2.6.4",
+    "date": "2026-12-18"
   }
 ]

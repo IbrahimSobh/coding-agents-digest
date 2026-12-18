@@ -1272,5 +1272,44 @@
     "flagged": "2026-12-18",
     "category": "security",
     "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.353-gateway-api-key",
+    "tool": "claude-code",
+    "version": "2.1.353",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+    "title": "Gateway requests need an API key setting",
+    "affects": "people who use `ANTHROPIC_AUTH_TOKEN` with a custom `ANTHROPIC_BASE_URL`, such as a gateway or proxy.",
+    "do": "set `ANTHROPIC_API_KEY`, `apiKeyHelper` or a custom header if your proxy answers 401.",
+    "deadline": null,
+    "flagged": "2026-12-18",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.353-mcp-hook-block",
+    "tool": "claude-code",
+    "version": "2.1.353",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+    "title": "mcp_tool hooks can block when a server drops",
+    "affects": "anyone with `mcp_tool` hooks that guard actions, when their MCP server connection is lost.",
+    "do": "add `\"onFailure\": \"continue\"` to the hook if the guarded action should go ahead.",
+    "deadline": null,
+    "flagged": "2026-12-18",
+    "category": "breaks-automation",
+    "dismissed": false
+  },
+  {
+    "id": "claude-code-2.1.353-dsa-dh-cutoff",
+    "tool": "claude-code",
+    "version": "2.1.353",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+    "title": "Cloud sessions end DSA and original Diffie-Hellman connections",
+    "affects": "owners of servers that cloud sessions reach and that support only DSA or the original Diffie-Hellman key exchange.",
+    "do": "update those servers before January 4, 2027, or cloud sessions will no longer connect to them.",
+    "deadline": "2027-01-04",
+    "flagged": "2026-12-18",
+    "category": "deadline",
+    "dismissed": false
   }
 ]

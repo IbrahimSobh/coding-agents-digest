@@ -588,5 +588,10 @@
     "updated": "2026-12-18T08:30+02:00",
     "window": "Dec 11 to Dec 18, 2026",
     "headline": "Codex CLI 0.179.0 fixes a symlink sandbox gap, approval rules keep tightening, and defaults shifted in three tools this week."
+  },
+  {
+    "updated": "2026-12-18T23:30+02:00",
+    "window": "Dec 11 to Dec 18, 2026",
+    "headline": "Approval rules keep tightening, with Kilo Code 7.10.0 enforcing org permissions and Claude Code 2.1.353 changing gateway auth."
   }
 ]

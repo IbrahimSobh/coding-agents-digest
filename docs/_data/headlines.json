@@ -598,5 +598,10 @@
     "updated": "2026-12-19T08:30+02:00",
     "window": "Dec 12 to Dec 19, 2026",
     "headline": "Antigravity CLI 1.6.1 adds Agent Plugins hooks and multimodal file reads, while approval rules and default settings keep shifting."
+  },
+  {
+    "updated": "2026-12-19T23:30+02:00",
+    "window": "Dec 12 to Dec 19, 2026",
+    "headline": "OpenCode 2.6.5 changes the default model for Google AI plans, as approval rules and defaults keep tightening across tools."
   }
 ]

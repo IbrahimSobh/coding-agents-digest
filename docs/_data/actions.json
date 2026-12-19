@@ -1311,5 +1311,18 @@
     "flagged": "2026-12-18",
     "category": "deadline",
     "dismissed": false
+  },
+  {
+    "id": "antigravity-cli-1.6.1-read-file-line-prefix",
+    "tool": "antigravity-cli",
+    "version": "1.6.1",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1",
+    "title": "`read_file` output drops line numbers",
+    "affects": "scripts and automation that parse `read_file` output, including `--output-format stream-json`.",
+    "do": "update the parser so it no longer expects a `<line>:` prefix on each line.",
+    "deadline": null,
+    "flagged": "2026-12-19",
+    "category": "breaks-automation",
+    "dismissed": false
   }
 ]

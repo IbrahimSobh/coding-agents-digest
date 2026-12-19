@@ -1,27 +1,24 @@
 {
-  "updated": "2026-12-18T23:30+02:00",
-  "updated_label": "Dec 18, 23:30",
-  "window": "Dec 11 to Dec 18, 2026",
-  "headline": "Approval rules keep tightening, with Kilo Code 7.10.0 enforcing org permissions and Claude Code 2.1.353 changing gateway auth.",
-  "themes": [
-    {
-      "tag": "Permissions",
-      "title": "Approval rules keep tightening",
-      "facts": "Claude Code [2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) makes auto mode check sandboxed Bash like any other command, [2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) stops `xargs` from inheriting Bash allow rules, [2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) blocks recursive deletes that auto mode flags, and [2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) refuses Bash `find` commands that use both `-prune` and `-delete`. Kilo Code [v7.10.0](https://github.com/Kilo-Org/kilocode/releases/tag/v7.10.0) enforces organization permissions on MCP, plugin and project tools. Antigravity CLI [1.5.30](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.30) requires exact full-command allow rules for commands that set `PATH`, and [1.5.31](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31) rejects overly broad saved grants.",
-      "so_what": "add exact allow rules for the commands your scripts run before you update, or they will start asking for approval."
-    },
-    {
-      "tag": "Sandbox",
-      "title": "Sandboxes and paths get stricter",
-      "facts": "Claude Code [2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) keeps its own program read-only inside the sandbox and uses your system's `bwrap` and `socat` first on Linux, and [2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) matches sandbox paths only by their exact name. Antigravity CLI [1.5.32](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.32) rejects workspace rule includes that leave the workspace, and Codex CLI [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) keeps a read-only sandbox in force when a folder is reached through a symlink.",
-      "so_what": "check your sandbox path lists, `bwrap` settings and rule includes before the next scheduled run."
-    },
-    {
-      "tag": "Defaults",
-      "title": "Defaults shift under your runs",
-      "facts": "Codex CLI [rust-v0.177.3](https://github.com/openai/codex/releases/tag/rust-v0.177.3) makes GPT-6.3 Astra the default model. Antigravity CLI [1.5.31](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31) follows each model's default reasoning effort instead of always `medium`, and [1.6.0](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.0) stops giving subagents prompt tools by default. Claude Code [2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) raises the subagent limit from 20 to 64. OpenCode [v2.6.4](https://github.com/anomalyco/opencode/releases/tag/v2.6.4) cuts long tool outputs from the middle by default.",
-      "so_what": "pin the model, reasoning effort and subagent limit in your settings if results or costs must stay the same."
-    }
-  ],
-  "watch_next": "Watch the Claude Code proxy change on January 5, 2027, the cloud DSA and Diffie-Hellman cutoff on January 4, 2027, and the Codestral retirement on December 31."
+ "updated": "2026-12-19T08:30+02:00",
+ "updated_label": "Dec 19, 08:30",
+ "window": "Dec 12 to Dec 19, 2026",
+ "headline": "Antigravity CLI 1.6.1 adds Agent Plugins hooks and multimodal file reads, while approval rules and default settings keep shifting.",
+ "themes": [
+  {"tag": "Permissions",
+   "title": "Approval rules keep tightening",
+   "facts": "Claude Code [2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) stops `xargs` from inheriting Bash allow rules, [2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) blocks recursive deletes that auto mode flags, and [2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) refuses Bash `find` commands that use both `-prune` and `-delete`. Antigravity CLI [1.5.30](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.30) requires exact full-command allow rules for commands that set `PATH`, [1.5.31](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31) rejects overly broad saved grants, and [1.6.1](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1) extends exact approval to commands that set variables such as `PYTHONEXECUTABLE`. Kilo Code [v7.10.0](https://github.com/Kilo-Org/kilocode/releases/tag/v7.10.0) enforces organization permissions on MCP, plugin and project tools.",
+   "so_what": "add exact allow rules for the commands your scripts run before you update, or they will start asking for approval."
+  },
+  {"tag": "Defaults",
+   "title": "Defaults shift under your runs",
+   "facts": "Codex CLI [rust-v0.177.3](https://github.com/openai/codex/releases/tag/rust-v0.177.3) makes GPT-6.3 Astra the default model. Antigravity CLI [1.5.31](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31) follows each model's default reasoning effort, and [1.6.0](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.0) stops giving subagents prompt tools by default. Claude Code [2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) raises the subagent limit from 20 to 64. OpenCode [v2.6.4](https://github.com/anomalyco/opencode/releases/tag/v2.6.4) cuts long tool outputs from the middle by default, and Antigravity CLI [1.6.1](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1) reads multimodal files by default.",
+   "so_what": "pin the model, reasoning effort and subagent limit in your settings if results or costs must stay the same."
+  },
+  {"tag": "Sandbox",
+   "title": "Sandboxes and paths get stricter",
+   "facts": "Claude Code [2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) matches sandbox paths only by their exact name. Antigravity CLI [1.5.32](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.32) rejects workspace rule includes that leave the workspace, and [1.6.1](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1) confines plugin and MCP configs to their allowed root so escaping symlinks are ignored. Codex CLI [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) keeps a read-only sandbox in force when a folder is reached through a symlink.",
+   "so_what": "check your sandbox path lists, `bwrap` settings and rule includes before the next scheduled run."
+  }
+ ],
+ "watch_next": "Watch the cloud DSA and Diffie-Hellman cutoff on January 4, 2027, and the proxy change for paid subscriptions on January 5, 2027."
 }

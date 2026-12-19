@@ -593,5 +593,10 @@
     "updated": "2026-12-18T23:30+02:00",
     "window": "Dec 11 to Dec 18, 2026",
     "headline": "Approval rules keep tightening, with Kilo Code 7.10.0 enforcing org permissions and Claude Code 2.1.353 changing gateway auth."
+  },
+  {
+    "updated": "2026-12-19T08:30+02:00",
+    "window": "Dec 12 to Dec 19, 2026",
+    "headline": "Antigravity CLI 1.6.1 adds Agent Plugins hooks and multimodal file reads, while approval rules and default settings keep shifting."
   }
 ]

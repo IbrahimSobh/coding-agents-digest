@@ -818,5 +818,10 @@
     "tool": "opencode",
     "tag": "v2.6.4",
     "date": "2026-12-18"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.6.1",
+    "date": "2026-12-18"
   }
 ]

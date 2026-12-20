@@ -828,5 +828,10 @@
         "tool": "opencode",
         "tag": "v2.6.5",
         "date": "2026-12-19"
+    },
+    {
+        "tool": "opencode",
+        "tag": "v2.6.6",
+        "date": "2026-12-20"
     }
 ]

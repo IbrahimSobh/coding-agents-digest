@@ -833,5 +833,10 @@
         "tool": "opencode",
         "tag": "v2.6.6",
         "date": "2026-12-20"
+    },
+    {
+        "tool": "claude-code",
+        "tag": "v2.1.354",
+        "date": "2026-12-21"
     }
 ]

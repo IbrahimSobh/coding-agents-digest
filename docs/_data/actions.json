@@ -1350,5 +1350,70 @@
     "flagged": "2026-12-21",
     "category": "breaks-automation",
     "dismissed": false
+  },
+  {
+    "id": "antigravity-cli-1.6.2-ask-beats-allow",
+    "tool": "antigravity-cli",
+    "version": "1.6.2",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2",
+    "title": "An ask rule now beats a saved allow rule",
+    "affects": "users with a saved `allow` rule and an `ask` rule for the same target.",
+    "do": "remove the `ask` rule if you want the `allow` rule to skip the prompt.",
+    "deadline": null,
+    "flagged": "2026-12-22",
+    "category": "default-change",
+    "dismissed": false
+  },
+  {
+    "id": "antigravity-cli-1.6.2-gemini-default-model",
+    "tool": "antigravity-cli",
+    "version": "1.6.2",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2",
+    "title": "New default model for Gemini API-key sessions",
+    "affects": "users who run Antigravity CLI with a Gemini API key.",
+    "do": "pin the model you want with `--model` so the new default does not change your results.",
+    "deadline": null,
+    "flagged": "2026-12-22",
+    "category": "default-change",
+    "dismissed": false
+  },
+  {
+    "id": "antigravity-cli-1.6.2-plugin-mcp-security",
+    "tool": "antigravity-cli",
+    "version": "1.6.2",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2",
+    "title": "Plugin and MCP OAuth security hardening",
+    "affects": "users of plugins or MCP servers that sign in with OAuth.",
+    "do": "update Antigravity CLI to 1.6.2 or later.",
+    "deadline": null,
+    "flagged": "2026-12-22",
+    "category": "security",
+    "dismissed": false
+  },
+  {
+    "id": "kilo-code-7.11.2-kilo-v1-stops",
+    "tool": "kilo-code",
+    "version": "7.11.2",
+    "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.2",
+    "title": "Kilo v1 stops once v2 takes over",
+    "affects": "users who still run Kilo v1 on a machine where Kilo v2 takes over.",
+    "do": "if you still need v1, follow the revert steps linked in the release notes.",
+    "deadline": null,
+    "flagged": "2026-12-22",
+    "category": "removed",
+    "dismissed": false
+  },
+  {
+    "id": "opencode-2.6.7-env-secrets-removed",
+    "tool": "opencode",
+    "version": "2.6.7",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+    "title": "The env_secrets experiment is removed",
+    "affects": "users who turned on the opt-in `env_secrets` setting.",
+    "do": "copy any stored secret you still need out of `Settings → Secrets` before you upgrade.",
+    "deadline": null,
+    "flagged": "2026-12-22",
+    "category": "loses-work",
+    "dismissed": false
   }
 ]

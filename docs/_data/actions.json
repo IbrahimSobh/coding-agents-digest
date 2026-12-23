@@ -1415,5 +1415,18 @@
     "flagged": "2026-12-22",
     "category": "loses-work",
     "dismissed": false
+  },
+  {
+    "id": "kilo-code-7.11.3-dependency-security-fixes",
+    "tool": "kilo-code",
+    "version": "7.11.3",
+    "url": "https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.3",
+    "title": "Dependency security fixes",
+    "affects": "anyone who runs Kilo Code in VS Code or the CLI.",
+    "do": "update Kilo Code to 7.11.3 or later.",
+    "deadline": null,
+    "flagged": "2026-12-23",
+    "category": "security",
+    "dismissed": false
   }
 ]

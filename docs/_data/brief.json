@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-22T23:30+02:00",
-  "updated_label": "Dec 22, 23:30",
-  "window": "Dec 15 to Dec 22, 2026",
-  "headline": "Claude Code 2.1.354 changed its default models, and Antigravity CLI 1.6.2 makes ask rules beat saved allow rules.",
+  "updated": "2026-12-23T08:30+02:00",
+  "updated_label": "Dec 23, 08:30",
+  "window": "Dec 16 to Dec 23, 2026",
+  "headline": "Claude Code made Opus 5.6 and Sonnet 5.6 the defaults, and Codex CLI 0.180.0 now reviews approvals automatically by default.",
   "themes": [
-    {
-      "tag": "Permissions",
-      "title": "Approval rules keep tightening",
-      "facts": "Claude Code [2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) stops `xargs` from inheriting Bash allow rules, [2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) blocks recursive deletes that auto mode flags, and [2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) refuses Bash `find` commands that use both `-prune` and `-delete`. Antigravity CLI [1.5.31](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31) rejects overly broad saved grants, and [1.6.1](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1) extends exact approval to commands that set variables such as `PYTHONEXECUTABLE`. Kilo Code [v7.10.0](https://github.com/Kilo-Org/kilocode/releases/tag/v7.10.0) enforces organization permissions on MCP, plugin and project tools. Antigravity CLI [1.6.2](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2) now lets an `ask` rule beat a saved `allow` rule.",
-      "so_what": "add exact allow rules for the commands your scripts run before you update, or they will start asking for approval."
-    },
     {
       "tag": "Defaults",
       "title": "Defaults shift under your runs",
-      "facts": "Claude Code [2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) makes Opus 5.6 and Sonnet 5.6 the default models, and starts them at medium effort. Claude Code [2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) raises the subagent limit from 20 to 64, Antigravity CLI [1.5.31](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31) follows each model's default reasoning effort, and OpenCode [v2.6.5](https://github.com/anomalyco/opencode/releases/tag/v2.6.5) makes Gemini Helium the default for Google AI plan sessions. Antigravity CLI [1.6.2](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2) changes the default model for Gemini API-key sessions, and Kilo Code [v7.11.2](https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.2) stops v1 once v2 takes over.",
-      "so_what": "pin the model, reasoning effort and subagent limit in your settings if results or costs must stay the same."
+      "facts": "Claude Code [2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) makes Opus 5.6 and Sonnet 5.6 the default models, and [2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) raises the subagent limit from 20 to 64. Codex CLI [rust-v0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) turns on automatic approval review by default, and OpenCode [v2.6.5](https://github.com/anomalyco/opencode/releases/tag/v2.6.5) makes Gemini Helium the default for Google AI plan sessions.",
+      "so_what": "pin models, subagent limits and approval reviewers in your settings if results or costs must stay the same."
+    },
+    {
+      "tag": "Permissions",
+      "title": "Approval rules keep tightening",
+      "facts": "Claude Code [2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) refuses Bash `find` commands that use both `-prune` and `-delete`, and Antigravity CLI [1.6.1](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1) wants exact-command approval for commands that set variables such as `PYTHONEXECUTABLE`. Antigravity CLI [1.6.2](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2) now lets an `ask` rule beat a saved `allow` rule, and Codex CLI [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) asks for separate approval before a sandboxed command is retried outside the sandbox.",
+      "so_what": "add exact allow rules for the commands your scripts run before you update, or they will start asking for approval."
     },
     {
       "tag": "Sandbox",
-      "title": "Sandboxes and paths get stricter",
-      "facts": "Claude Code [2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) matches sandbox paths only by their exact name. Antigravity CLI [1.5.32](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.32) rejects workspace rule includes that leave the workspace, and [1.6.1](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1) confines plugin and MCP configs to their allowed root so escaping symlinks are ignored. Codex CLI [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) keeps a read-only sandbox in force when a folder is reached through a symlink. Antigravity CLI [1.6.2](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2) also hardens plugin symlinks and MCP OAuth metadata.",
-      "so_what": "check your sandbox path lists, `bwrap` settings and rule includes before the next scheduled run."
+      "title": "Sandboxes and symlinks get stricter",
+      "facts": "Codex CLI [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) keeps the read-only sandbox in force when a folder is reached through a symlink, and Antigravity CLI [1.5.29](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.29) closes its own symlink gaps. Claude Code [2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) matches sandbox paths only by their exact name, and Antigravity CLI [1.6.2](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2) confines plugin symlinks and MCP OAuth metadata.",
+      "so_what": "check your sandbox path lists and rule includes now, since the stricter checks apply to every run."
     }
   ],
   "watch_next": "Watch the cloud DSA and Diffie-Hellman cutoff on January 4, 2027, and the proxy change for paid subscriptions on January 5, 2027."

@@ -633,5 +633,10 @@
     "updated": "2026-12-22T23:30+02:00",
     "window": "Dec 15 to Dec 22, 2026",
     "headline": "Claude Code 2.1.354 changed its default models, and Antigravity CLI 1.6.2 makes ask rules beat saved allow rules."
+  },
+  {
+    "updated": "2026-12-23T08:30+02:00",
+    "window": "Dec 16 to Dec 23, 2026",
+    "headline": "Claude Code made Opus 5.6 and Sonnet 5.6 the defaults, and Codex CLI 0.180.0 now reviews approvals automatically by default."
   }
 ]

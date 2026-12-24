@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-23T23:30+02:00",
-  "updated_label": "Dec 23, 23:30",
-  "window": "Dec 16 to Dec 23, 2026",
-  "headline": "Claude Code made Opus 5.6 and Sonnet 5.6 the defaults, and Codex CLI 0.180.0 now reviews approvals automatically by default.",
+  "updated": "2026-12-24T08:30+02:00",
+  "updated_label": "Dec 24, 08:30",
+  "window": "Dec 17 to Dec 24, 2026",
+  "headline": "Antigravity CLI 1.6.4 cuts the default subagent depth to 5 and hardens MCP and OAuth security; Claude Code 2.1.358 adds a Windows auto-mode check.",
   "themes": [
     {
       "tag": "Defaults",
       "title": "Defaults shift under your runs",
-      "facts": "Claude Code [2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) makes Opus 5.6 and Sonnet 5.6 the default models, and [2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) raises the subagent limit from 20 to 64. Codex CLI [rust-v0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) turns on automatic approval review by default, and OpenCode [v2.6.5](https://github.com/anomalyco/opencode/releases/tag/v2.6.5) makes Gemini Helium the default for Google AI plan sessions.",
-      "so_what": "pin models, subagent limits and approval reviewers in your settings if results or costs must stay the same."
+      "facts": "Claude Code [2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) makes Opus 5.6 and Sonnet 5.6 the default models, and Antigravity CLI [1.6.4](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4) lowers the default subagent nesting depth from 10 to 5. Codex CLI [rust-v0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) turns on automatic approval review by default, and OpenCode [v2.6.5](https://github.com/anomalyco/opencode/releases/tag/v2.6.5) makes Gemini Helium the default for Google AI plan sessions.",
+      "so_what": "pin models and approval reviewers in your settings if results or costs must stay the same, and expect subagent chains deeper than 5 to fail."
     },
     {
       "tag": "Permissions",
@@ -18,9 +18,9 @@
     },
     {
       "tag": "Security",
-      "title": "Security fixes land in tool dependencies and plugins",
-      "facts": "Kilo Code [v7.11.3](https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.3) updates packages that had open high-severity Dependabot alerts, and Antigravity CLI [1.6.2](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2) confines plugin symlinks and MCP OAuth metadata.",
-      "so_what": "update Kilo Code to 7.11.3 and Antigravity CLI to 1.6.2 or later."
+      "title": "Security fixes land in tools, plugins and MCP",
+      "facts": "Kilo Code [v7.11.3](https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.3) updates packages that had open high-severity Dependabot alerts, and Antigravity CLI [1.6.2](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2) confines plugin symlinks and MCP OAuth metadata. Antigravity CLI [1.6.4](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4) rejects malformed MCP server URLs and blocks OAuth redirects from `https` to `http`.",
+      "so_what": "update Kilo Code to 7.11.3 and Antigravity CLI to 1.6.4 or later."
     }
   ],
   "watch_next": "Watch the cloud DSA and Diffie-Hellman cutoff on January 4, 2027, and the proxy change for paid subscriptions on January 5, 2027."

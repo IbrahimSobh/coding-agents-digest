@@ -883,5 +883,15 @@
     "tool": "kilo-code",
     "tag": "v7.11.3",
     "date": "2026-12-23"
+  },
+  {
+    "tool": "claude-code",
+    "tag": "v2.1.358",
+    "date": "2026-12-24"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.6.4",
+    "date": "2026-12-24"
   }
 ]

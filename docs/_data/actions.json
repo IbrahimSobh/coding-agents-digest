@@ -1428,5 +1428,18 @@
     "flagged": "2026-12-23",
     "category": "security",
     "dismissed": false
+  },
+  {
+    "id": "antigravity-cli-1.6.4-mcp-oauth-security",
+    "tool": "antigravity-cli",
+    "version": "1.6.4",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4",
+    "title": "MCP and OAuth security hardening",
+    "affects": "anyone who uses MCP servers or OAuth sign-in with Antigravity CLI.",
+    "do": "update Antigravity CLI to 1.6.4 or later.",
+    "deadline": null,
+    "flagged": "2026-12-24",
+    "category": "security",
+    "dismissed": false
   }
 ]

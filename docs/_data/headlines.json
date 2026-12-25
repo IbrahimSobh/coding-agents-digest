@@ -658,5 +658,10 @@
     "updated": "2026-12-25T08:30+02:00",
     "window": "Dec 18 to Dec 25, 2026",
     "headline": "Antigravity CLI 1.6.4 cuts the default subagent depth to 5 and hardens MCP and OAuth security; Claude Code 2.1.358 adds a Windows auto-mode check."
+  },
+  {
+    "updated": "2026-12-25T23:30+02:00",
+    "window": "Dec 18 to Dec 25, 2026",
+    "headline": "Antigravity CLI 1.6.4 cuts the default subagent depth to 5 and hardens MCP and OAuth security; Claude Code 2.1.358 adds a Windows auto-mode check."
   }
 ]

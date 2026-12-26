@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25T23:30+02:00",
- "updated_label": "Dec 25, 23:30",
- "window": "Dec 18 to Dec 25, 2026",
+ "updated": "2026-12-26T08:30+02:00",
+ "updated_label": "Dec 26, 08:30",
+ "window": "Dec 19 to Dec 26, 2026",
  "headline": "Antigravity CLI 1.6.4 cuts the default subagent depth to 5 and hardens MCP and OAuth security; Claude Code 2.1.358 adds a Windows auto-mode check.",
  "themes": [
   {
@@ -9,12 +9,6 @@
    "title": "Defaults shift under your runs",
    "facts": "Claude Code [2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) makes Opus 5.6 and Sonnet 5.6 the default models, and Antigravity CLI [1.6.4](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4) lowers the default subagent nesting depth from 10 to 5. Codex CLI [rust-v0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) turns on automatic approval review by default, and OpenCode [v2.6.5](https://github.com/anomalyco/opencode/releases/tag/v2.6.5) makes Gemini Helium the default for Google AI plan sessions.",
    "so_what": "pin models and approval reviewers in your settings if results or costs must stay the same, and expect subagent chains deeper than 5 to fail."
-  },
-  {
-   "tag": "Permissions",
-   "title": "Approval rules keep tightening",
-   "facts": "Claude Code [2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) refuses Bash `find` commands that use both `-prune` and `-delete`, and Antigravity CLI [1.6.1](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1) wants exact-command approval for commands that set variables such as `PYTHONEXECUTABLE`. Antigravity CLI [1.6.2](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2) now lets an `ask` rule beat a saved `allow` rule, and Codex CLI [rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) asks for separate approval before a sandboxed command is retried outside the sandbox.",
-   "so_what": "add exact allow rules for the commands your scripts run before you update, or they will start asking for approval."
   },
   {
    "tag": "Security",

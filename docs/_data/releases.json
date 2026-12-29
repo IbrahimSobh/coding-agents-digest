@@ -893,5 +893,10 @@
     "tool": "antigravity-cli",
     "tag": "1.6.4",
     "date": "2026-12-24"
+  },
+  {
+    "tool": "antigravity-cli",
+    "tag": "1.6.5",
+    "date": "2026-12-29"
   }
 ]

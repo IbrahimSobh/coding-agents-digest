@@ -718,5 +718,10 @@
   "updated": "2026-12-31T08:30+02:00",
   "window": "Dec 24 to Dec 31, 2026",
   "headline": "Antigravity CLI 1.6.7 stops reading global hooks.json as a path manifest, joining this week's config breaks in OpenCode and Antigravity."
+ },
+ {
+  "updated": "2026-12-31T23:30+02:00",
+  "window": "Dec 24 to Dec 31, 2026",
+  "headline": "Antigravity CLI 1.6.7 stops reading global hooks.json as a path manifest, joining this week's config breaks in OpenCode and Antigravity."
  }
 ]

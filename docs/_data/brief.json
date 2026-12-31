@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-30T23:30+02:00",
- "updated_label": "Dec 30, 23:30",
- "window": "Dec 23 to Dec 30, 2026",
- "headline": "OpenCode 2.7.0 removes the webfetch tool, and Antigravity CLI 1.6.6 requires a saved sign-in for headless runs.",
+ "updated": "2026-12-31T08:30+02:00",
+ "updated_label": "Dec 31, 08:30",
+ "window": "Dec 24 to Dec 31, 2026",
+ "headline": "Antigravity CLI 1.6.7 stops reading global hooks.json as a path manifest, joining this week's config breaks in OpenCode and Antigravity.",
  "themes": [
-  {
-   "tag": "Defaults",
-   "title": "Defaults shift under your runs",
-   "facts": "Codex CLI [rust-v0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) turns on automatic approval review by default, and Antigravity CLI [1.6.4](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4) lowers the default subagent nesting depth from 10 to 5.",
-   "so_what": "pin the approval reviewer and subagent depth in your settings if results or limits must stay the same."
-  },
-  {
-   "tag": "Security",
-   "title": "Security fixes land in tools and MCP",
-   "facts": "Kilo Code [v7.11.3](https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.3) updates packages that had open high-severity Dependabot alerts, and Antigravity CLI [1.6.4](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4) rejects malformed MCP server URLs and blocks OAuth redirects from `https` to `http`.",
-   "so_what": "update Kilo Code to 7.11.3 and Antigravity CLI to 1.6.6 so both fixes are in."
-  },
   {
    "tag": "Config",
    "title": "Upgrades need config changes",
-   "facts": "Antigravity CLI [1.6.6](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.6) fails unauthenticated `-p` and `stream-json` runs at once, and OpenCode [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) removes the `webfetch` tool, which custom agents must allow through `execute`.",
-   "so_what": "run `agy login` on automated machines and check custom agent permissions before you upgrade."
+   "facts": "Antigravity CLI [1.6.6](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.6) fails unauthenticated `-p` and `stream-json` runs at once, OpenCode [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) removes the `webfetch` tool, and Antigravity CLI [1.6.7](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.7) stops reading global `hooks.json` as a path manifest.",
+   "so_what": "run `agy login` on automated machines, allow `webfetch` through `execute` in custom agents, and move hook paths before you upgrade."
+  },
+  {
+   "tag": "Security",
+   "title": "Security fixes land in MCP and OAuth",
+   "facts": "Antigravity CLI [1.6.4](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4) rejects malformed MCP server URLs and blocks OAuth redirects from `https` to `http`.",
+   "so_what": "update Antigravity CLI to 1.6.4 or later."
+  },
+  {
+   "tag": "Subagents",
+   "title": "Subagents change how they run",
+   "facts": "Antigravity CLI [1.6.4](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4) lowers the default subagent nesting depth from 10 to 5, OpenCode [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) makes subagents report only after their background jobs finish, and Antigravity CLI [1.6.7](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.7) stops `/swarm` members from switching models on their own when quota runs out.",
+   "so_what": "expect subagent chains deeper than 5 to fail, and check that subagents you start do not wait on background jobs you expect to end early."
   }
  ],
- "watch_next": "Watch whether OpenCode's new `opencode_api` permission changes what custom agents can reach, and whether more headless Antigravity runs fail until they sign in."
+ "watch_next": "Watch whether OpenCode's new `opencode_api` permission changes what custom agents can reach, and whether the hooks.json change breaks global setups."
 }

@@ -1467,5 +1467,18 @@
   "flagged": "2026-12-30",
   "category": "removed",
   "dismissed": false
+ },
+ {
+  "id": "antigravity-cli-1.6.7-hooks-path-manifest",
+  "tool": "antigravity-cli",
+  "version": "1.6.7",
+  "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.7",
+  "title": "Global hooks.json is no longer read as a path manifest",
+  "affects": "anyone with a global `~/.gemini/config/hooks.json` that lists other hook files, or uses top-level `entries`, `exclude` or `inherits` keys.",
+  "do": "move the hook paths it lists to the place the built-in `agy-customizations` skill describes (verify), then run `agy plugin validate`.",
+  "deadline": null,
+  "flagged": "2026-12-31",
+  "category": "breaks-automation",
+  "dismissed": false
  }
 ]

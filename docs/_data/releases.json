@@ -913,5 +913,10 @@
   "tool": "antigravity-cli",
   "tag": "1.6.7",
   "date": "2026-12-31"
+ },
+ {
+  "tool": "kilo-code",
+  "tag": "v7.11.5",
+  "date": "2027-01-01"
  }
 ]

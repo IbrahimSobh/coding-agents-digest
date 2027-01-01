@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T08:30+02:00",
- "updated_label": "Jan 1, 08:30",
+ "updated": "2027-01-01T23:30+02:00",
+ "updated_label": "Jan 1, 23:30",
  "window": "Dec 25 to Jan 1, 2027",
- "headline": "Antigravity CLI 1.6.7 stops reading global hooks.json as a path manifest, joining OpenCode 2.7.0's webfetch removal as a config break.",
+ "headline": "Kilo Code 7.11.5 extends organization shell rules to sh, dash and ksh; the week's main action stays Antigravity CLI's hooks.json change.",
  "themes": [
   {
    "tag": "Config",
@@ -17,10 +17,10 @@
    "so_what": "check that subagents you start do not wait on background jobs you expect to end early, and expect swarm members to pause when quota runs out."
   },
   {
-   "tag": "Status line",
-   "title": "Status lines get quota data",
-   "facts": "Antigravity CLI [1.6.5](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.5) gives custom status line and terminal title scripts a `model.quota_bucket` value with the quota of the selected model.",
-   "so_what": "a status line script can show how much quota the model you picked has left."
+   "tag": "Policy",
+   "title": "Organization shell rules reach more shells",
+   "facts": "Kilo Code [v7.11.5](https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.5) applies organization shell policy to sh, dash and ksh, so shared allow, ask and deny rules cover these shells too.",
+   "so_what": "organization shell rules now apply to sh, dash and ksh as well."
   }
  ],
  "watch_next": "Watch whether the next Antigravity CLI release changes hooks.json path handling again, and whether OpenCode's new `opencode_api` permission changes what custom agents can reach."

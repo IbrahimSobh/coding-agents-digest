@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T23:30+02:00",
- "updated_label": "Dec 31, 23:30",
- "window": "Dec 24 to Dec 31, 2026",
- "headline": "Antigravity CLI 1.6.7 stops reading global hooks.json as a path manifest, joining this week's config breaks in OpenCode and Antigravity.",
+ "updated": "2027-01-01T08:30+02:00",
+ "updated_label": "Jan 1, 08:30",
+ "window": "Dec 25 to Jan 1, 2027",
+ "headline": "Antigravity CLI 1.6.7 stops reading global hooks.json as a path manifest, joining OpenCode 2.7.0's webfetch removal as a config break.",
  "themes": [
   {
    "tag": "Config",
@@ -11,17 +11,17 @@
    "so_what": "run `agy login` on automated machines, allow `webfetch` through `execute` in custom agents, and move hook paths before you upgrade."
   },
   {
-   "tag": "Security",
-   "title": "Security fixes land in MCP and OAuth",
-   "facts": "Antigravity CLI [1.6.4](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4) rejects malformed MCP server URLs and blocks OAuth redirects from `https` to `http`.",
-   "so_what": "update Antigravity CLI to 1.6.4 or later."
+   "tag": "Subagents",
+   "title": "Subagents and swarms wait more",
+   "facts": "OpenCode [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) makes subagents report only after their background jobs finish, and Antigravity CLI [1.6.7](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.7) makes `/swarm` members report an exhausted model and wait instead of switching models on their own.",
+   "so_what": "check that subagents you start do not wait on background jobs you expect to end early, and expect swarm members to pause when quota runs out."
   },
   {
-   "tag": "Subagents",
-   "title": "Subagents change how they run",
-   "facts": "Antigravity CLI [1.6.4](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4) lowers the default subagent nesting depth from 10 to 5, OpenCode [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) makes subagents report only after their background jobs finish, and Antigravity CLI [1.6.7](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.7) stops `/swarm` members from switching models on their own when quota runs out.",
-   "so_what": "expect subagent chains deeper than 5 to fail, and check that subagents you start do not wait on background jobs you expect to end early."
+   "tag": "Status line",
+   "title": "Status lines get quota data",
+   "facts": "Antigravity CLI [1.6.5](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.5) gives custom status line and terminal title scripts a `model.quota_bucket` value with the quota of the selected model.",
+   "so_what": "a status line script can show how much quota the model you picked has left."
   }
  ],
- "watch_next": "Watch whether OpenCode's new `opencode_api` permission changes what custom agents can reach, and whether the hooks.json change breaks global setups."
+ "watch_next": "Watch whether the next Antigravity CLI release changes hooks.json path handling again, and whether OpenCode's new `opencode_api` permission changes what custom agents can reach."
 }
